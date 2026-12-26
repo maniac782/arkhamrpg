@@ -6,6 +6,10 @@
 (function(){
 var TAG_DAYS=14,KEY='apl-wn-seen',TKEY='apl-wn-tags';
 var E=window.WHATSNEW=[
+ {id:'2026-12-26-copy-house-rules',date:'2026-12-26',tags:[],
+  title:tk('Copy house rules between campaigns'),
+  banner:tk('New: copy your house rules from one campaign to another.'),
+  body:tk('Starting a new campaign with the same house rules? In its Settings, under House rules, pick one of your other campaigns and choose Copy. Its rules, weapons and equipment are added (ones you already have by the same name are skipped), and you can change each campaign’s copy without affecting the other.')},
  {id:'2026-12-05-errata',date:'2026-12-05',tags:[],
   title:tk('Core Rulebook errata 1.31'),
   banner:tk('Rules updated to the official errata (version 1.31).'),

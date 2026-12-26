@@ -466,11 +466,36 @@ function houseHtml(c,own){
  });
  h+=list.length?'<div class="list">'+list.join('')+'</div>':'<p class="note" style="margin:0">'+t('None.')+'</p>';
  h+='<div class="row"><span class="note">'+t('Write your own:')+'</span><button class="btn sm" data-a="hnew" data-kind="rule">'+t('+ Rule')+'</button><button class="btn sm" data-a="hnew" data-kind="weapon">'+t('+ Weapon')+'</button><button class="btn sm" data-a="hnew" data-kind="gear">'+t('+ Equipment')+'</button></div>';
+ // Reuse the house rules of another campaign you're in (yours or one you play in).
+ const others=camps.filter(x=>x.id!==c.id);
+ if(others.length){const sel=others.some(x=>x.id===ui.hcopyFrom)?ui.hcopyFrom:others[0].id;ui.hcopyFrom=sel;
+  h+='<div class="row" style="align-items:flex-end"><label class="field" style="flex:1;min-width:200px"><span class="lbl">'+t('Copy house rules from another campaign')+'</span><select class="f" id="hr-from">'+others.map(x=>'<option value="'+esc(x.id)+'"'+(x.id===sel?' selected':'')+'>'+esc(x.name)+'</option>').join('')+'</select></label><button class="btn sm" data-a="hcopy" '+(ui.hcopyBusy?'disabled':'')+'>'+(ui.hcopyBusy?t('Copying…'):t('Copy'))+'</button></div>'+
+   '<p class="note" style="margin:0">'+t('Adds that campaign’s rules, weapons and equipment here. Ones with the same name as a house rule you already have are skipped, and changing them later doesn’t affect the other campaign.')+'</p>';}
  return h+'</section>';
+}
+// Copies another campaign's house rules into this one (new ids; same-named ones skipped; within the database's limits).
+const HR_MAX={rules:10,weapons:40,gear:60};
+async function copyHouse(){
+ const src=camps.find(x=>x.id===ui.hcopyFrom);if(!hr||!src||src.id===hrCid)return;
+ ui.hcopyBusy=true;render();
+ try{
+  const sn=await db.doc('campaigns/'+src.id+'/settings/house').get(),d=sn.exists?sn.data():{};
+  const had=customs().length,key=x=>String(x.n||'').trim().toLowerCase();
+  const pick={rules:(d.rules||[]).filter(r=>r.custom||r.id==='universalAmmo'),weapons:d.weapons||[],gear:d.gear||[]};
+  let added=0,full=0;
+  for(const k of ['rules','weapons','gear']){const have=new Set(hr[k].map(key));
+   for(const x of pick[k]){if(!key(x)||have.has(key(x)))continue;if(hr[k].length>=HR_MAX[k]){full++;continue;}
+    hr[k].push({...x,id:x.id==='universalAmmo'?x.id:rid()});have.add(key(x));added++;}}
+  if(!added){toast(full?t('No room for more house rules here.'):t('Nothing new to copy from {name}.',{name:src.name}));return;}
+  if(!had&&d.on)hr.on=true;
+  saveHouse();
+  toast(full?tn('Copied {n} house rule from {name}; {m} didn’t fit.','Copied {n} house rules from {name}; {m} didn’t fit.',added,{name:src.name,m:full}):tn('Copied {n} house rule from {name}.','Copied {n} house rules from {name}.',added,{name:src.name}));
+ }catch(e){(window.quotaHit&&quotaHit(e),console.warn(e));toast(t('Couldn’t copy the house rules. Try again.'));}
+ finally{ui.hcopyBusy=false;render();}
 }
 const NUMK=['a','c','rc'];
 function findCustom(id){for(const k of ['rules','weapons','gear']){const it=hr[k].find(x=>x.id===id);if(it)return it;}return null;}
-function houseChange(el){if(!hr)return false;
+function houseChange(el){if(el.id==='hr-from'){ui.hcopyFrom=el.value;return true;}if(!hr)return false;
  if(el.dataset.hr==='on'){hr.on=el.checked;saveHouse();return true;}
  if(el.dataset.hc){const it=findCustom(el.dataset.hc);if(it){if(el.checked)delete it.off;else it.off=true;saveHouse();}return true;}
  if(el.dataset.hx){const it=findCustom(el.dataset.hx);if(!it)return true;const k=el.dataset.k;
@@ -553,6 +578,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b
   case 'home':ui.view='home';ui.err='';render();break;
   case 'hnew':if(hr){const k=b.dataset.kind,id=rid();const base=k==='rule'?{id,n:'',note:'',custom:true}:k==='weapon'?{id,n:'',s:'Ranged Combat',d:'',i:'',r:'',a:0,c:0,rc:0,fr:false,sp:''}:{id,cat:t('Useful items'),n:'',c:0,note:''};hr[LIST[k]].push(base);ui.hedit=id;saveHouse();render();const f=document.getElementById('hx-'+id+'-n');if(f)f.focus();}break;
   case 'cphotodel':db.doc('campaigns/'+ui.cid).update({photo:FV().delete(),photoFull:FV().delete()}).then(()=>toast(t('Picture removed.'))).catch(er=>{if(window.quotaHit&&quotaHit(er))return;toast(t('Couldn’t remove it. Try again.'));});break;
+  case 'hcopy':copyHouse();break;
   case 'hedit':ui.hedit=b.dataset.id;render();break;
   case 'hdone':ui.hedit=null;render();break;
   case 'hdel':if(hr){const k=LIST[b.dataset.kind];hr[k]=hr[k].filter(x=>x.id!==b.dataset.id);if(ui.hedit===b.dataset.id)ui.hedit=null;saveHouse();render();}break;

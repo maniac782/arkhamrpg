@@ -6,6 +6,10 @@
 (function(){
 var TAG_DAYS=14,KEY='apl-wn-seen',TKEY='apl-wn-tags';
 var E=window.WHATSNEW=[
+ {id:'2026-12-27-gm-name-picture',date:'2026-12-27',tags:[],
+  title:tk('GMs can rename the campaign'),
+  banner:tk('GMs can now rename the campaign and change its picture.'),
+  body:tk('Not only the owner: the campaign’s GM now has Settings too, where they can rename it, add or change its picture and set the next session. Invites, house rules and choosing the GM stay with the owner.')},
  {id:'2026-12-26-copy-house-rules',date:'2026-12-26',tags:[],
   title:tk('Copy house rules between campaigns'),
   banner:tk('New: copy your house rules from one campaign to another.'),

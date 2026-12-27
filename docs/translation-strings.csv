@@ -10,11 +10,11 @@ English,Kind,Belongs to,Where
 "(habitual) — once per session, a simple action uses one to remove 1 horror.",text,Catalog,js/catalog.js:294
 (house rule),text,,js/ledger/3-render.js:351
 "(lucky item) — once per session, a simple action recovers 1 insight.",text,Catalog,js/catalog.js:293
-(no name yet),text,,js/home.js:449
+(no name yet),text,,js/home.js:452
 (no username),text,,js/admin.js:120
 (shared by your {n} × {weapon}),text,,js/ledger/3-render.js:177
 (shared),text,Catalog,js/catalog.js:330
-(you),text,,js/home.js:308 js/ledger/3-render.js:78 js/ledger/4-creator.js:115 js/ledger/4-creator.js:118
+(you),text,,js/home.js:311 js/ledger/3-render.js:78 js/ledger/4-creator.js:115 js/ledger/4-creator.js:118
 {amount} left,text,,js/ledger/3-render.js:170 js/ledger/3-render.js:182 js/ledger/3-render.js:197
 {amount} left of {budget},text,,js/ledger/4-creator.js:165
 {archetype} · tier {n} · {xp} XP,text,,js/ledger/3-render.js:334
@@ -51,8 +51,8 @@ English,Kind,Belongs to,Where
 {n} min,text,,js/avatar.js:154
 {n} of {m},text,,js/home.js:60
 {n} of {m} scenes played,text,,js/ledger/6-gm.js:124
-{n} of {max},text,,js/home.js:240 js/home.js:304
-{n} of {max} spots used,text,,js/home.js:314
+{n} of {max},text,,js/home.js:240 js/home.js:307
+{n} of {max} spots used,text,,js/home.js:317
 {n} of {max} XP left,text,,js/ledger/4-creator.js:150
 {n} on horror dice: trauma,text,,js/ledger/6-gm.js:424
 {n} ones,plural,,js/ledger/6-gm.js:424
@@ -60,7 +60,7 @@ English,Kind,Belongs to,Where
 {n} played,text,,js/ledger/6-gm.js:99
 {n} reloads shared,plural,,js/ledger/3-render.js:170
 {n} scenes,plural,,js/ledger/6-gm.js:99
-{n} shots,plural,,js/home.js:434
+{n} shots,plural,,js/home.js:437
 {n} sixes,plural,,js/ledger/6-gm.js:424
 {n} spells,plural,,js/ledger/3-render.js:440
 {n} successes,plural,,js/ledger/6-gm.js:424
@@ -68,7 +68,7 @@ English,Kind,Belongs to,Where
 {n} unused XP now,text,,js/ledger/6-gm.js:327
 {n} XP,text,,js/ledger/3-render.js:371 js/ledger/3-render.js:374 js/ledger/3-render.js:459 js/ledger/4-creator.js:58 js/ledger/4-creator.js:157
 {name} invited you to join,text,,js/home.js:225
-{name} is now the GM.,text,,js/home.js:612
+{name} is now the GM.,text,,js/home.js:615
 {name} is saved in this browser. Make an account any time to keep it safe and invite your group.,text,,js/home.js:165
 "{name} is saved only in this browser. Save it to your account to keep it safe, open it anywhere and invite your group.",text,,js/home.js:250
 {name} joined the party.,text,,js/ledger/4-creator.js:42 js/ledger/4-creator.js:211 js/ledger/4-creator.js:213
@@ -78,16 +78,16 @@ English,Kind,Belongs to,Where
 {name}’s sheet is locked. Unlock it first.,text,,js/ledger/4-creator.js:212
 {name}’s sheet is locked. Unlock it to make changes.,text,,js/ledger/1-state.js:201
 {skill} improved to {r}+ ({n} XP),text,,js/ledger/2-rules.js:48
-← My campaigns,text,,js/home.js:36 js/home.js:59 js/home.js:257 js/home.js:296
+← My campaigns,text,,js/home.js:36 js/home.js:59 js/home.js:257 js/home.js:298
 ↑ {n} XP,text,,js/ledger/3-render.js:165 js/ledger/4-creator.js:145
 + Add an investigator,text,,js/ledger/3-render.js:52
 + Add pictures,text,,js/ledger/6b-gallery.js:22
 + Create my investigator,text,,js/ledger/3-render.js:52
-+ Equipment,text,,js/home.js:468
++ Equipment,text,,js/home.js:471
 + New investigator,text,,js/ledger/3-render.js:29 help.html:96
 + reload {price},text,,js/ledger/4-creator.js:169
-+ Rule,text,,js/home.js:468
-+ Weapon,text,,js/home.js:468
++ Rule,text,,js/home.js:471
++ Weapon,text,,js/home.js:471
 +{n} reloads,plural,Catalog,js/catalog.js:330
 +{n} to trauma rolls this session,text,Catalog,js/catalog.js:331 js/ledger/3-render.js:214
 +/− per die,text,,js/ledger/6-gm.js:422
@@ -160,7 +160,7 @@ English,Kind,Belongs to,Where
 "<b>Fighting from the Encounter tab:</b> on investigators you can edit, the Encounter tab has the fight controls too: spend and refill dice, take damage, heal, strain, horror and insight, ammo and reloads, and adding injuries and traumas. Your own investigators come first. Tap a name or portrait for the full sheet.",text,,help.html:124
 "<b>From your other books:</b> when the GM ticks a supplement under Books we own, its player options appear too. Songs of New Orleans adds the <b>Musician</b> archetype, new weapons, musical instruments and gear, tomes, and lists in <b>Tomes, relics &amp; debts</b> for <b>Rituals</b>, <b>Relics</b> and <b>Favors</b>, each with its rules in short and the page to look up. Musician knacks add <b>music dice</b>: roll them in a different color; a 6 explodes (roll another), but a 1 cancels one of your successes. Its Hypothermia and Extreme Old Age injuries join the injury picker, and its Longing and Hypnotized traumas join the trauma picker.",text,,help.html:101
 "<b>Game text is paraphrased.</b> Knack effects, gear notes, enemy profiles and the reminders on the printable sheet are short summaries in our own words, not copied from the book. Names and numbers are only there so your sheet can track them.",text,,help.html:169
-"<b>GM:</b> chosen by the owner (the owner can be the GM). Gets the <b>GM</b> tab, and can award XP, start sessions and refill pools for everyone. Only the GM can see GM notes and enemies or clues that haven't been revealed.",text,,help.html:71
+"<b>GM:</b> chosen by the owner (the owner can be the GM). Gets the <b>GM</b> tab, and can award XP, start sessions and refill pools for everyone. The GM can also rename the campaign, change its picture and set the next session in its <b>Settings</b>. Only the GM can see GM notes and enemies or clues that haven't been revealed.",text,,help.html:71
 "<b>Horror.</b> Refill horror dice first, up to your limit. A 1 on a horror die means a trauma.",text,Catalog,js/catalog.js:341
 "<b>House rules:</b> the owner writes them in the campaign’s Settings: rule changes, weapons and equipment, each ticked on or off. Starting another campaign with the same rules? Under House rules, pick one of your other campaigns (yours or one you play in) and choose <b>Copy</b>. Ones with the same name as a rule you already have are skipped, and each campaign’s copy can then be changed on its own.",text,,help.html:70
 <b>Injury.</b> Successes equal to or greater than a weapon’s injury rating also inflict an injury (1d6 + 1 per injury).,text,Catalog,js/catalog.js:340
@@ -177,7 +177,7 @@ English,Kind,Belongs to,Where
 "<b>Notifications.</b> If you turn on notifications on a phone or computer, the site stores that device's push address (a long code from your browser) with your account so it can send reminders, revealed clues and, if you choose, fight turns. Turning notifications off, or deleting your account, removes it.",text,,privacy.html:51
 "<b>On your device.</b> Your browser keeps a copy of recent campaign data so pages load quickly, plus your sign-in. If you try the site without an account, that campaign is kept only in your browser and isn't sent to the site unless you save it to an account. Nothing is used for advertising or tracking, and there are no analytics.",text,,privacy.html:56
 "<b>Original design.</b> The printable sheet has the same fields as the official one so it feels familiar, but its artwork and styling are our own, and the site uses only public-domain art. No artwork or logos from the books are reproduced.",text,,help.html:170
-"<b>Owner:</b> whoever started the campaign. Invites players, chooses the GM, sets house rules and the campaign picture, assigns investigators to players, and can remove members or delete the campaign. By default the owner can only change their own investigator; ticking <b>Let me edit every investigator</b> in Settings lets them change anyone's, and ticking <b>Let the GM edit every investigator</b> does the same for the GM. Ticking <b>Let me use the GM tools</b> gives the owner the GM tab too, alongside the GM.",text,,help.html:69
+"<b>Owner:</b> whoever started the campaign. Invites players, chooses the GM, sets house rules, names the campaign and sets its picture, assigns investigators to players, and can remove members or delete the campaign. By default the owner can only change their own investigator; ticking <b>Let me edit every investigator</b> in Settings lets them change anyone's, and ticking <b>Let the GM edit every investigator</b> does the same for the GM. Ticking <b>Let me use the GM tools</b> gives the owner the GM tab too, alongside the GM.",text,,help.html:69
 <b>Pick a username.</b> It's the name other players see. Your email is never shown to them.,text,,help.html:48
 "<b>Pictures.</b> Portraits, profile photos, campaign pictures, handouts and gallery pictures are stored as files in Google Cloud Storage. Each has a long random link; anyone who has a picture's link can open it, and the site only shows links to the people who can see that picture.",text,,privacy.html:49
 "<b>Player:</b> makes or claims one investigator and is the only one who can change it, apart from the GM's session tools.",text,,help.html:72
@@ -315,7 +315,7 @@ A brass slide instrument for bass and tenor lines.,text,Catalog,js/catalog.js:26
 A bus ticket to a nearby town such as Kingsport or Innsmouth.,text,Catalog,js/catalog.js:264
 a campaign,text,,js/home.js:169
 A campaign,text,,js/home.js:236
-"A campaign can have up to {n} members, counting invites.",text,,js/home.js:515
+"A campaign can have up to {n} members, counting invites.",text,,js/home.js:518
 A campaign can have up to 12 members.,text,,help.html:83
 "A cat named Ralphie has gone missing in Ulthar, and at nightfall the gathering cats will take justice into their own claws. Ralphie had found out that a passing merchant stole a turquoise cat figurine from the university, with help from a black cat.",text,Adventure: dk-ulthar,js/adventures.js:182
 "A cheap mail-order violin for country, blues and folk.",text,Catalog,js/catalog.js:261
@@ -398,7 +398,7 @@ A painter who has finally found an audience,text,Adventure: dk-icon,js/adventure
 A Palace of Pink Marble,text,Adventure: km-silk,js/adventures.js:225
 "A plank from a 1683 wreck said to carry part of John Dee’s occult library floats up near Marbletooth Island, and the Eben Hall School hires the investigators as divers. Something huge, banished under the sea floor centuries ago, is clawing its way out.",text,Adventure: dk-deep,js/adventures.js:152
 "A pocket compass for finding north, and the way home.",text,Catalog,js/catalog.js:253
-"A Portuguese-speaking player reworked the Portuguese translation’s game terms to read more naturally, and distances in Portuguese now show in meters. The stick of dynamite also now lists its 45 ft throwing range from the Core Rulebook instead of just “Thrown”, in every language.",text,What's new: 2026-11-28-portuguese,js/whatsnew.js:20
+"A Portuguese-speaking player reworked the Portuguese translation’s game terms to read more naturally, and distances in Portuguese now show in meters. The stick of dynamite also now lists its 45 ft throwing range from the Core Rulebook instead of just “Thrown”, in every language.",text,What's new: 2026-11-28-portuguese,js/whatsnew.js:24
 A possible ally who knows about the stray dogs (use her profile),text,Adventure: km-harbor,js/adventures.js:215
 A Prayer to St. Mary,text,Adventure: am-road,js/adventures.js:81
 A private cabin and a good dining room.,text,Catalog,js/catalog.js:259
@@ -483,7 +483,7 @@ Add a custom weapon,text,,js/ledger/3-render.js:171
 Add a favor…,text,,js/ledger/3-render.js:458
 Add a knack by hand,text,,js/ledger/3-render.js:332
 Add a knack…,text,,js/ledger/3-render.js:335 js/ledger/4-creator.js:156
-Add a picture,text,,js/home.js:264 js/home.js:299 js/ledger/6-gm.js:146 js/ledger/6-gm.js:430
+Add a picture,text,,js/home.js:264 js/home.js:301 js/ledger/6-gm.js:146 js/ledger/6-gm.js:430
 Add a relic…,text,,js/ledger/3-render.js:458
 Add a ritual…,text,,js/ledger/3-render.js:458
 Add a tome from the book,text,,js/ledger/3-render.js:442
@@ -500,7 +500,7 @@ Add enemies and set their pools yourself. Campaigns saved to an account can also
 Add equipment…,text,,js/ledger/3-render.js:339
 Add free,text,,js/ledger/3-render.js:335 js/ledger/3-render.js:339 js/ledger/3-render.js:344 js/ledger/3-render.js:348 js/ledger/3-render.js:352
 Add from the book,text,,js/ledger/6-gm.js:408
-Add invite,text,,js/home.js:317
+Add invite,text,,js/home.js:320
 Add item,text,,js/ledger/3-render.js:224
 Add picture,text,,js/ledger/3-render.js:146
 Add to calendar,text,,js/avatar.js:141 js/avatar.js:197 js/avatar.js:207 privacy.html:50
@@ -519,7 +519,7 @@ Added to the sheet: {name},text,,js/ledger/5-events.js:113
 Added to the shopping list.,text,,js/ledger/5-events.js:257
 Adding the first {n} pictures.,text,,js/ledger/6b-gallery.js:40
 "Adds a Spike ranged attack (damage 2, injury 5, 20 ft). Anyone it damages who skips or fails a Resolve reaction spends their whole next turn moving away from it by the safest route.",text,Enemy: Shadows of the Labyrinth,js/npcs.js:201
-"Adds that campaign’s rules, weapons and equipment here. Ones with the same name as a house rule you already have are skipped, and changing them later doesn’t affect the other campaign.",text,,js/home.js:473
+"Adds that campaign’s rules, weapons and equipment here. Ones with the same name as a house rule you already have are skipped, and changing them later doesn’t affect the other campaign.",text,,js/home.js:476
 Adds: {list}.,text,,js/ledger/3-render.js:305
 Admin,text,,js/admin.js:86 js/admin.js:87 js/avatar.js:19 admin.html:37
 Advantage if its claws hit this turn. +1 to its injury rolls,text,Enemy: La Sirene,js/npcs.js:552
@@ -530,7 +530,7 @@ Advantage on Melee Combat and Resolve actions within 30 ft of open flame. Horror
 Adventure: {name},text,,js/ledger/6-gm.js:349
 Adventurer,text,Archetype: Adventurer,js/catalog.js:7 js/ledger/1-state.js:21
 Adventures,text,,js/ledger/6-gm.js:123 js/ledger/6-gm.js:126
-Adventures you’ve played,text,What's new: 2026-11-25-played,js/avatar.js:19 js/home.js:60 js/whatsnew.js:38 help.html:127
+Adventures you’ve played,text,What's new: 2026-11-25-played,js/avatar.js:19 js/home.js:60 js/whatsnew.js:42 help.html:127
 Adversaries,text,,js/ledger/6-gm.js:401
 Adversaries are surprised,text,,js/ledger/6-gm.js:402
 Adversaries’ turn,text,,js/ledger/6-gm.js:66 js/ledger/6-gm.js:404
@@ -584,7 +584,7 @@ Ambition’s Folly,text,Enemy,js/npcs.js:24
 Ambitious,text,Catalog; Enemy: Shadows of the Labyrinth,js/catalog.js:192 js/npcs.js:206
 Ambitious · Ambition’s Folly,text,Enemy: Shadows of the Labyrinth,js/npcs.js:206
 Ambush,text,Catalog,js/catalog.js:119
-Ammo,text,Catalog,js/catalog.js:329 js/home.js:460 js/ledger/3-render.js:175
+Ammo,text,Catalog,js/catalog.js:329 js/home.js:463 js/ledger/3-render.js:175
 ammo {n},text,,js/ledger/4-creator.js:167
 Ammo {n} loaded,text,,js/ledger/3-render.js:173 js/ledger/6-gm.js:226
 Ammo {n} spent,text,,js/ledger/3-render.js:173 js/ledger/6-gm.js:226
@@ -651,7 +651,7 @@ Anyone struck must pass a Resolve reaction or vanish to another time or place,te
 Anyone who enters its mouth (or is swallowed) vanishes to another dimension or place on Earth.,text,Enemy: Burrowing Wyrm,js/npcs.js:420
 Anyone who touches it or hits it in melee takes 1 damage (mundane armor doesn’t help) and 1 horror.,text,Enemy: Witches of Boons and Blights,js/npcs.js:796
 Anyone with the link can edit this sheet.,text,,js/ledger/3-render.js:101
-Anyone with this link can join after signing in. Share it in your group chat.,text,,js/home.js:315
+Anyone with this link can join after signing in. Share it in your group chat.,text,,js/home.js:318
 Anyone within 10 ft who rolls any 1s suffers damage or horror (GM’s choice) equal to the number of Watchers within 10 ft.,text,Enemy: Faceless Watcher,js/npcs.js:429
 Appears in the center of Kingsport,text,Adventure: dk-manifest,js/adventures.js:138
 "Apple Calendar (iPhone, Mac)",text,,js/avatar.js:210
@@ -669,7 +669,7 @@ Ardor,text,Tome: The Thibodeaux-Landry Recipes,js/tomes.js:62
 "Arkham Horror RPG Ledger keeps your group's Arkham Horror RPG investigators in one place. Every change shows up for everyone at the table straight away, on phones, tablets and laptops.",text,,help.html:40
 Arkham Investigator,text,Catalog,js/catalog.js:320
 Arkham investigator sheet,text,Catalog,js/catalog.js:300
-Arkham Mysteries,text,Adventure: am; What's new: 2026-11-25-arkham-mysteries,js/adventures.js:7 js/whatsnew.js:34
+Arkham Mysteries,text,Adventure: am; What's new: 2026-11-25-arkham-mysteries,js/adventures.js:7 js/whatsnew.js:38
 Arkham sheet,text,,js/ledger/4-creator.js:239
 Arkham’s newspaper,text,Adventure: am-thrice,js/adventures.js:90
 Around town,text,Catalog,js/catalog.js:265 js/ledger/3-render.js:338
@@ -770,7 +770,7 @@ Below the cliffs; explore it at low tide,text,Adventure: km-leap,js/adventures.j
 Belt and Holster,text,Catalog,js/catalog.js:252
 Benefits,text,,js/ledger/3-render.js:450
 Best,text,,js/ledger/3-render.js:165
-"Better Portuguese, and the dynamite range",text,What's new: 2026-11-28-portuguese,js/whatsnew.js:18
+"Better Portuguese, and the dynamite range",text,What's new: 2026-11-28-portuguese,js/whatsnew.js:22
 Bicycle,text,Catalog,js/catalog.js:254
 Bigger pool,text,,js/ledger/6-gm.js:259
 Billie Adler,text,Adventure: km-leap; Enemy: Billie Adler,js/adventures.js:221 js/npcs.js:810
@@ -840,7 +840,7 @@ Breathes underwater; a simple action swims 10 ft.,text,Enemy: Deep One; Enemy: G
 Breathes underwater; a simple action swims 20 ft. Can’t move on land.,text,Enemy: La Sirene,js/npcs.js:551
 Bright Light,text,Enemy: Wraith of the Immemorial City,js/npcs.js:547
 Brilliant Insight,text,Catalog,js/catalog.js:75 js/demo.js:5 js/ledger/1-state.js:18
-Bring an investigator to a new campaign,text,What's new: 2026-10-21-bring,js/whatsnew.js:78
+Bring an investigator to a new campaign,text,What's new: 2026-10-21-bring,js/whatsnew.js:82
 Bring an investigator you already have,text,,js/ledger/4-creator.js:56 js/ledger/4-creator.js:57 help.html:96
 Bring back older entries,text,,js/ledger/1-state.js:195 js/ledger/3-render.js:248
 Bring over,text,,js/ledger/4-creator.js:58
@@ -896,13 +896,13 @@ Calvin Wright,text,Enemy: Calvin Wright,js/npcs.js:106
 Camera,text,Catalog,js/catalog.js:252
 Campaign,text,,js/ledger/6-gm.js:360 js/ledger/6-gm.js:449
 Campaign completed,text,,js/ledger/5-events.js:246
-Campaign deleted.,text,,js/admin.js:169 js/home.js:619
+Campaign deleted.,text,,js/admin.js:169 js/home.js:622
 Campaign marked complete.,text,,js/ledger/5-events.js:245
-Campaign name,text,,js/home.js:260 js/home.js:298
+Campaign name,text,,js/home.js:260 js/home.js:300
 Campaign or owner,text,,js/admin.js:95
-Campaign picture,text,,js/home.js:299
+Campaign picture,text,,js/home.js:301
 Campaign reopened.,text,,js/ledger/5-events.js:245
-Campaign settings,text,,js/home.js:297
+Campaign settings,text,,js/home.js:299
 Campaigns,text,,js/admin.js:93 js/admin.js:94
 Campaigns you own,text,,js/home.js:240
 Campaigns you own are deleted for everyone: {list}.,text,,js/home.js:49
@@ -934,13 +934,13 @@ Can’t go above 10,text,,js/ledger/3-render.js:362
 Can’t move unless an intelligent creature is within 5 ft; then it moves freely for thirty minutes.,text,Enemy: The Sculptor of Talarion,js/npcs.js:733
 Can’t move.,text,Enemy: Omniphagous Fungi,js/npcs.js:308
 Can’t open this campaign,text,,js/ledger/3-render.js:417
-Can’t reach the server. Check your connection.,text,,js/home.js:331
+Can’t reach the server. Check your connection.,text,,js/home.js:334
 Can’t react to avoid attacks while it can see a corpse.,text,Enemy,js/npcs.js:17
 Can’t spend dice to move away from an opponent until the scene ends.,text,Catalog,js/catalog.js:201
 "Can’t swim. Doused with water, he loses Boon of Speed for the scene.",text,"Enemy: Wally Rigg, Unleashed",js/npcs.js:789
 Can’t use Aid an Ally until the end of the scene.,text,Catalog,js/catalog.js:192
-Cancel,text,,js/admin.js:115 js/admin.js:116 js/admin.js:117 js/admin.js:145 js/avatar.js:48 js/avatar.js:117 js/cropper.js:25 js/home.js:51 js/home.js:52 js/home.js:252 js/home.js:266 js/home.js:307
-Cancel invite,text,,js/home.js:319
+Cancel,text,,js/admin.js:115 js/admin.js:116 js/admin.js:117 js/admin.js:145 js/avatar.js:48 js/avatar.js:117 js/cropper.js:25 js/home.js:51 js/home.js:52 js/home.js:252 js/home.js:266 js/home.js:310
+Cancel invite,text,,js/home.js:322
 Cancels all damage and injuries from a hit; ruined after 3 hits.,text,Catalog,js/catalog.js:250
 Candle,text,Catalog,js/catalog.js:251
 Cane Knife,text,Catalog: Cane Knife,js/catalog.js:243
@@ -953,18 +953,18 @@ Carl Sanford,text,Adventure: am-thrice; Enemy: Carl Sanford,js/adventures.js:89 
 Cash left,text,,js/ledger/4-creator.js:172
 Cat of Ulthar,text,Adventure: dk-ulthar; Enemy: Cat of Ulthar,js/adventures.js:184 js/npcs.js:658
 Catching the Wyrm,text,Adventure: tf-wyrm,js/adventures.js:64
-Category,text,,js/home.js:462
+Category,text,,js/home.js:465
 Cautious,text,Catalog; Enemy: Shadows of the Labyrinth; Enemy: Mi-Go Abductor,js/catalog.js:194 js/npcs.js:201 js/npcs.js:518
 Cautious · Creeping Fear,text,Enemy: Shadows of the Labyrinth,js/npcs.js:201
 Cautious Abductor,text,Enemy: Mi-Go Abductor,js/npcs.js:518
 Center of Attention,text,"Enemy: Alterri, Starving Artist",js/npcs.js:640
 Chairperson of the Shrouded Silk Society; secretly training members to fight in the Dreamlands,text,Adventure: km-silk,js/adventures.js:227
 Change,text,,js/ledger/3-render.js:37
-Change any investigator and delete Recent entries. Untick to play by the same rules as everyone else. You can still choose who plays each investigator.,text,,js/home.js:298
+Change any investigator and delete Recent entries. Untick to play by the same rules as everyone else. You can still choose who plays each investigator.,text,,js/home.js:302
 Change for 2 XP,text,,js/ledger/3-render.js:317
 Change GM PIN,text,,js/ledger/3-render.js:297
 Change photo,text,,js/home.js:41
-Change picture,text,,js/home.js:264 js/home.js:299 js/ledger/3-render.js:148 js/ledger/6-gm.js:146 js/ledger/6-gm.js:430
+Change picture,text,,js/home.js:264 js/home.js:301 js/ledger/3-render.js:148 js/ledger/6-gm.js:146 js/ledger/6-gm.js:430
 Change username,text,,js/admin.js:119
 Changed personality trait to {trait} (2 XP),text,,js/ledger/3-render.js:321
 Changed portrait,text,,js/ledger/3-render.js:73
@@ -1003,7 +1003,7 @@ Choose a skill…,text,,js/ledger/3-render.js:372
 Choose a vehicle first.,text,,js/ledger/5-events.js:93
 Choose a vehicle…,text,,js/ledger/3-render.js:348
 Choose a weapon first.,text,,js/ledger/5-events.js:95
-"Choose Adventures you’ve played in the menu under your icon to mark the published adventures you’ve played or run as GM, whether or not they were in a campaign here. Only you see the list. In a campaign’s Journal, Add to your list puts an adventure on it in one tap.",text,What's new: 2026-11-25-played,js/whatsnew.js:40
+"Choose Adventures you’ve played in the menu under your icon to mark the published adventures you’ve played or run as GM, whether or not they were in a campaign here. Only you see the list. In a campaign’s Journal, Add to your list puts an adventure on it in one tap.",text,What's new: 2026-11-25-played,js/whatsnew.js:44
 Choose an archetype,text,,js/ledger/4-creator.js:81
 "Choose an archetype (under Player, archetype &amp; XP) to pick knacks from its list.",text,,js/ledger/3-render.js:332
 Choose an archetype first.,text,,js/ledger/2-rules.js:52
@@ -1050,8 +1050,8 @@ Close,text,,js/avatar.js:44 js/avatar.js:75 js/avatar.js:111 js/avatar.js:282 js
 Close Call,text,Catalog,js/catalog.js:30
 "Clothes with subtle religious markings, rope. Eztli armor: −2 damage from attacks (minimum 1).",text,Enemy: Eztli Guardian,js/npcs.js:440
 "Clothes, tools and maybe a vehicle that fit its profession.",text,Enemy: Cultist of Ash,js/npcs.js:216
-Clue notifications off.,text,,js/home.js:592
-Clue notifications on.,text,,js/home.js:592
+Clue notifications off.,text,,js/home.js:595
+Clue notifications on.,text,,js/home.js:595
 Clue revealed to the players.,text,,js/ledger/6-gm.js:308
 Clue saved. Reveal it when they find it.,text,,js/ledger/6-gm.js:308
 Clues &amp; handouts,text,,js/ledger/6-gm.js:353 js/ledger/6-gm.js:427
@@ -1148,63 +1148,63 @@ Continue on this device →,text,,js/home.js:165
 Continue with Google,text,,js/home.js:194
 Control the Elements,text,Enemy: Mummy,js/npcs.js:447
 "Cooking, baking, pastry, charcuterie and butchery; Acadian and classical French cuisine, poisons, potions, tinctures, brewing and distilling",text,Tome: The Thibodeaux-Landry Recipes,js/tomes.js:60
-Copied {n} house rules from {name}; {m} didn’t fit.,plural,,js/home.js:492
-Copied {n} house rules from {name}.,plural,,js/home.js:492
-Copy,text,,js/home.js:472 help.html:70
+Copied {n} house rules from {name}; {m} didn’t fit.,plural,,js/home.js:495
+Copied {n} house rules from {name}.,plural,,js/home.js:495
+Copy,text,,js/home.js:475 help.html:70
 Copy as text,text,,js/ledger/6-gm.js:443
-Copy house rules between campaigns,text,What's new: 2026-12-26-copy-house-rules,js/whatsnew.js:10
-Copy house rules from another campaign,text,,js/home.js:472
-Copy link,text,,js/home.js:274 js/home.js:315
+Copy house rules between campaigns,text,What's new: 2026-12-26-copy-house-rules,js/whatsnew.js:14
+Copy house rules from another campaign,text,,js/home.js:475
+Copy link,text,,js/home.js:274 js/home.js:318
 "Copy one of your investigators from another campaign, with their skills, knacks, XP, gear, money, injuries and portrait. They start a fresh session here. The original stays in its campaign.",text,,js/ledger/4-creator.js:57
-Copying…,text,,js/home.js:472
+Copying…,text,,js/home.js:475
 Core Rulebook,text,Adventure: core,js/adventures.js:5 js/home.js:173 js/ledger/4-creator.js:125 help.html:168
-Core Rulebook errata 1.31,text,What's new: 2026-12-05-errata,js/whatsnew.js:14
+Core Rulebook errata 1.31,text,What's new: 2026-12-05-errata,js/whatsnew.js:18
 Corpse Frenzy,text,Enemy,js/npcs.js:18
 Corsair of Leng,text,Adventure: dk-manifest; Enemy: Corsair of Leng,js/adventures.js:136 js/npcs.js:678
-costs nothing,text,,js/home.js:434 js/home.js:435
+costs nothing,text,,js/home.js:437 js/home.js:438
 Couldn’t add that picture. Try again.,text,,js/ledger/6b-gallery.js:55
 Couldn’t add the investigator. Try again.,text,,js/ledger/3-render.js:133
 Couldn’t change that.,text,,js/ledger/5-events.js:124
-Couldn’t change the GM.,text,,js/home.js:612
+Couldn’t change the GM.,text,,js/home.js:615
 Couldn’t claim it ({code}). Someone may have just taken it.,text,,js/ledger/5-events.js:58
-Couldn’t clear it. Try again.,text,,js/home.js:585 js/ledger/6-gm.js:504
+Couldn’t clear it. Try again.,text,,js/home.js:588 js/ledger/6-gm.js:504
 Couldn’t connect to Firebase — check the settings,text,,js/ledger/7-boot.js:61
 Couldn’t connect. Check your connection and try again.,text,,js/avatar.js:129
-Couldn’t copy the campaign. It’s still saved on this device; try again.,text,,js/home.js:408
-Couldn’t copy the house rules. Try again.,text,,js/home.js:493
+Couldn’t copy the campaign. It’s still saved on this device; try again.,text,,js/home.js:411
+Couldn’t copy the house rules. Try again.,text,,js/home.js:496
 Couldn’t copy. Select the text instead.,text,,js/ledger/6-gm.js:508
 Couldn’t delete it. Try again.,text,,js/ledger/6b-gallery.js:60
 Couldn’t delete that account. Try again.,text,,js/admin.js:53
-Couldn’t delete that.,text,,js/home.js:619
+Couldn’t delete that.,text,,js/home.js:622
 Couldn’t delete that. Try again.,text,,js/ledger/6-gm.js:19
-Couldn’t do that ({code}). Try again.,text,,js/home.js:334 js/ledger/5-events.js:189
-Couldn’t do that.,text,,js/home.js:610 js/home.js:611
+Couldn’t do that ({code}). Try again.,text,,js/home.js:337 js/ledger/5-events.js:189
+Couldn’t do that.,text,,js/home.js:613 js/home.js:614
 Couldn’t finish deleting. Try again.,text,,js/home.js:155
 Couldn’t give it up ({code}).,text,,js/ledger/5-events.js:59
-Couldn’t join. Try again.,text,,js/home.js:535
-Couldn’t leave. Try again.,text,,js/home.js:618
+Couldn’t join. Try again.,text,,js/home.js:538
+Couldn’t leave. Try again.,text,,js/home.js:621
 Couldn’t load,text,,js/admin.js:89
 Couldn’t load that session. Publish the updated rules (see README).,text,,js/ledger/6-gm.js:61
-"Couldn’t load the house rules ({code}). Reload the page; if it keeps happening, the latest database rules may not be published yet.",text,,js/home.js:443
+"Couldn’t load the house rules ({code}). Reload the page; if it keeps happening, the latest database rules may not be published yet.",text,,js/home.js:446
 Couldn’t load the older entries. Try again.,text,,js/ledger/3-render.js:265 js/ledger/5-events.js:204
-Couldn’t load your campaigns.,text,,js/home.js:359
+Couldn’t load your campaigns.,text,,js/home.js:362
 Couldn’t read one of those pictures.,text,,js/ledger/6b-gallery.js:41
 Couldn’t read that image.,text,,js/ledger/6-gm.js:300
 Couldn’t read that image. Try a JPG or PNG.,text,,js/cropper.js:12
-Couldn’t remove it. Try again.,text,,js/home.js:580 js/home.js:586
+Couldn’t remove it. Try again.,text,,js/home.js:583 js/home.js:589
 Couldn’t remove that investigator. Try again.,text,,js/ledger/3-render.js:139
-Couldn’t remove them.,text,,js/home.js:615
+Couldn’t remove them.,text,,js/home.js:618
 Couldn’t save that change. Check your connection and try again.,text,,js/ledger/1-state.js:218
 Couldn’t save that.,text,,js/home.js:121
-Couldn’t save that. Try again.,text,,js/home.js:561 js/home.js:587 js/ledger/5-events.js:247 js/ledger/6-gm.js:18 js/ledger/6-gm.js:120 js/ledger/6-gm.js:503
-Couldn’t save the house rules.,text,,js/home.js:432
+Couldn’t save that. Try again.,text,,js/home.js:564 js/home.js:590 js/ledger/5-events.js:247 js/ledger/6-gm.js:18 js/ledger/6-gm.js:120 js/ledger/6-gm.js:503
+Couldn’t save the house rules.,text,,js/home.js:435
 Couldn’t save the new investigator. Try again.,text,,js/ledger/4-creator.js:212
 Couldn’t save the new order.,text,,js/home.js:89
-Couldn’t save the photo. Try again.,text,,js/home.js:561
+Couldn’t save the photo. Try again.,text,,js/home.js:564
 Couldn’t save the picture. Try again.,text,,js/home.js:213
-Couldn’t send it. Try again in a bit.,text,,js/home.js:609
+Couldn’t send it. Try again in a bit.,text,,js/home.js:612
 Couldn’t send that. Try again in a moment.,text,,js/avatar.js:62 js/avatar.js:134
-Couldn’t show a test here.,text,,js/home.js:596
+Couldn’t show a test here.,text,,js/home.js:599
 Couldn’t turn on notifications here. Try again.,text,,js/home.js:132
 Couldn’t upload a picture. Check your connection and try again.,text,,js/ledger/6b-gallery.js:49
 Couldn’t upload the picture. Check your connection and try again.,text,,js/ledger/6-gm.js:149
@@ -1220,7 +1220,7 @@ Create account,text,,js/home.js:198
 Create an account,text,,js/home.js:192 js/home.js:200
 Create campaign,text,,js/home.js:266
 Create Gate: Dreamlands,text,Catalog,js/catalog.js:99
-Create invite link,text,,js/home.js:316
+Create invite link,text,,js/home.js:319
 Created in the ledger,text,,js/ledger/4-creator.js:107
 Creature of the Deep,text,Enemy: Mutated Deep One,js/npcs.js:629
 Creature of the Flame,text,Enemy,js/npcs.js:33
@@ -1246,12 +1246,12 @@ Current adventure,text,,js/ledger/6-gm.js:98 js/ledger/6-gm.js:397
 Curse,text,Tome: The Thibodeaux-Landry Recipes,js/tomes.js:63
 Curse of Enervation,text,Enemy: Priest of the Empty Sky,js/npcs.js:840
 Curse of the Canal,text,Adventure: sn-canal,js/adventures.js:103
-"Custom enemies, pictures and groups",text,What's new: 2026-10-24-enemies,js/whatsnew.js:72
+"Custom enemies, pictures and groups",text,What's new: 2026-10-24-enemies,js/whatsnew.js:76
 custom enemy,text,,js/ledger/6-gm.js:160
 Custom enemy,text,,js/ledger/6-gm.js:170 js/ledger/6-gm.js:408 help.html:122
 Dagger,text,Catalog: Dagger,js/catalog.js:225 js/demo.js:5
-Damage,text,,js/home.js:460 js/ledger/3-render.js:175 js/ledger/6-gm.js:227
-damage {n},text,,js/home.js:434
+Damage,text,,js/home.js:463 js/ledger/3-render.js:175 js/ledger/6-gm.js:227
+damage {n},text,,js/home.js:437
 "Damage lowers the pool limit. At 0 you’re wounded. Straining restores the limit, then you roll an injury at the end of your turn.",text,,js/ledger/3-render.js:161
 Damaged,text,,js/ledger/3-render.js:15 js/ledger/6-gm.js:198 help.html:90
 "Damaged or trapped, it sprays ichor for free: one character within 20 ft must pass an Agility reaction with disadvantage or be coated, and a Hound of Tindalos arrives near them at the end of the next round. Removing it is a very difficult Intuition action (difficult with gasoline or mineral spirits).",text,Enemy: Tindalos Alpha,js/npcs.js:434
@@ -1292,21 +1292,21 @@ Defeated {n} × {enemy},text,,js/ledger/6-gm.js:192
 "Delay the effects of poison, gas, venom or other mind- or body-altering substances or spells indefinitely. While you do, simple actions become complex and complex actions get harder (up to very difficult).",text,Catalog,js/catalog.js:144
 Delete,text,,js/admin.js:145 js/ledger/6b-gallery.js:27 js/ledger/6b-gallery.js:28 help.html:61
 Delete “{name}” for all {n} members? This can’t be undone.,plural,,js/admin.js:145
-Delete “{name}” for everyone? This can’t be undone.,text,,js/home.js:321
+Delete “{name}” for everyone? This can’t be undone.,text,,js/home.js:324
 Delete “{name}” from this browser? This can’t be undone.,text,,js/home.js:252
 Delete {name}’s account for good?,text,,js/admin.js:116
 Delete account,text,,js/admin.js:116
 Delete account…,text,,js/admin.js:119
-Delete campaign,text,,js/home.js:321
+Delete campaign,text,,js/home.js:324
 Delete campaign…,text,,js/admin.js:148
 Delete clue,text,,js/ledger/6-gm.js:294
 Delete my account,text,,js/home.js:47 help.html:138 privacy.html:78
 Delete my account…,text,,js/home.js:50
-Delete this campaign…,text,,js/home.js:321
+Delete this campaign…,text,,js/home.js:324
 Delete this picture?,text,,js/ledger/6b-gallery.js:28
 Delete…,text,,js/home.js:253
 Deleted clue “{clue}”,text,,js/ledger/6-gm.js:490
-Deleted from this browser.,text,,js/home.js:571
+Deleted from this browser.,text,,js/home.js:574
 Deleting the account… this can take up to a minute.,text,,js/admin.js:161
 Deleting the campaign…,text,,js/admin.js:169
 Deleting your account… keep this page open.,text,,js/home.js:48
@@ -1350,7 +1350,7 @@ Disadvantage on everything in sunlight.,text,Enemy,js/npcs.js:16
 "Discard 1 die. If you have none, add 1 to trauma rolls for the rest of the session.",text,,js/ledger/1-state.js:76
 "Discard all dice. If you have none, add 1 to trauma rolls for the rest of the session.",text,,js/ledger/1-state.js:77
 Discordant Notes,text,Catalog,js/catalog.js:115
-Dismiss,text,What's new: 2026-10-19-multiclass,js/whatsnew.js:101
+Dismiss,text,What's new: 2026-10-19-multiclass,js/whatsnew.js:105
 Dispersed,text,Enemy: Omniphagous Fungi,js/npcs.js:306
 Dissection Kit,text,Catalog,js/catalog.js:252
 Disturbance in the Deep,text,Adventure: dk-deep,js/adventures.js:151
@@ -1365,7 +1365,7 @@ Doctor Henry Armitage,text,Adventure: tf-mind; Enemy: Doctor Henry Armitage,js/a
 Doctor N,text,Adventure: dk-sanctuary; Enemy: Doctor N,js/adventures.js:178 js/adventures.js:179 js/npcs.js:653
 Dodgy,text,Catalog,js/catalog.js:127
 Doesn’t attack or hinder anyone unless provoked.,text,Enemy: Web-spinner,js/npcs.js:723
-Done,text,,js/admin.js:130 js/home.js:463 js/ledger/4-creator.js:173 js/ledger/6-gm.js:314
+Done,text,,js/admin.js:130 js/home.js:466 js/ledger/4-creator.js:173 js/ledger/6-gm.js:314
 Double Express Rifle,text,Catalog: Double Express Rifle,js/catalog.js:212
 Double-Barreled Shotgun,text,Catalog: Double-Barreled Shotgun; Enemy: Ranch Hand,js/catalog.js:211 js/npcs.js:494
 Double-Edged Sword,text,Enemy: Incarnation of Ekwensu,js/npcs.js:365
@@ -1388,7 +1388,7 @@ Dreamlands mysteries,text,Enemy: Red-footed Wamp; Enemy: The Sculptor of Talario
 Dreamlands Wanderer,text,Enemy: Maximillious Brook,js/npcs.js:821
 Dreams and Nightmares,text,Enemy: Isellia,js/npcs.js:806
 Dreams and Plans,text,Adventure: km-leap,js/adventures.js:219
-Dreams of Kingsport,text,Adventure: dk; What's new: 2026-11-27-kingsport,js/adventures.js:9 js/whatsnew.js:26 help.html:102
+Dreams of Kingsport,text,Adventure: dk; What's new: 2026-11-27-kingsport,js/adventures.js:9 js/whatsnew.js:30 help.html:102
 Dreams of Shrouded Silk,text,Adventure: km-silk; Enemy: Hune-Mist Fledgling Swarm; Enemy: Maximillious Brook; Enemy: Irving Windermere,js/adventures.js:223 js/npcs.js:814 js/npcs.js:820 js/npcs.js:827 js/npcs.js:831 js/npcs.js:835 js/npcs.js:839
 Drifter,text,Enemy: Drifter,js/npcs.js:65
 Drinker of Life,text,Enemy: Drinker of Life,js/npcs.js:309
@@ -1439,7 +1439,7 @@ Eat Lead!,text,Catalog; Enemy,js/catalog.js:130 js/demo.js:5 js/npcs.js:14
 Ecdysial Vulnerability,text,Enemy: Neph,js/npcs.js:667
 Echoed Tantrum,text,Enemy: Enthralled Child,js/npcs.js:741
 "Eddie’s parents, who raised Leo",text,Adventure: km-harbor,js/adventures.js:215
-Edit,text,,js/home.js:454 js/ledger/3-render.js:147
+Edit,text,,js/home.js:457 js/ledger/3-render.js:147
 Edit picture,text,,js/ledger/3-render.js:147
 Effigy of Elokoss,text,Enemy: Effigy of Elokoss,js/npcs.js:234
 Eidolon,text,Enemy: The Sculptor of Talarion,js/npcs.js:730
@@ -1467,7 +1467,7 @@ Enchanted weapons and faith or spell knacks get past its Ethereal.,text,Enemy: W
 Enchanted weapons and faith or spell knacks get past its Incorporeal.,text,Enemy: Snake Spirit,js/npcs.js:476
 Encounter,text,,js/ledger/3-render.js:29 js/ledger/6-gm.js:407
 Encounter in the Night,text,Adventure: km-harbor,js/adventures.js:213
-Encounter tab,text,What's new: 2026-11-12-enctab,js/whatsnew.js:53
+Encounter tab,text,What's new: 2026-11-12-enctab,js/whatsnew.js:57
 Encountered,text,,js/ledger/6-gm.js:262 help.html:122
 Encountered {enemy},text,,js/ledger/6-gm.js:468
 End fight,text,,js/ledger/6-gm.js:404
@@ -1492,8 +1492,8 @@ Enter the master key.,text,,js/ledger/5-events.js:177
 Enter the passcode to edit. Anyone can still view it.,text,,js/ledger/3-render.js:101
 Enter the passcode.,text,,js/ledger/5-events.js:176
 Enter your email so we can reply.,text,,js/avatar.js:127
-Enter your email.,text,,js/home.js:340
-Enter your password.,text,,js/home.js:329 js/home.js:342
+Enter your email.,text,,js/home.js:343
+Enter your password.,text,,js/home.js:332 js/home.js:345
 Enthrall,text,Enemy: Mummy,js/npcs.js:448
 Enthralled Child,text,Adventure: dk-manifest; Enemy: Enthralled Child,js/adventures.js:136 js/npcs.js:739
 Enthralled Townsfolk,text,Adventure: am-road; Enemy: Enthralled Townsfolk,js/adventures.js:82 js/npcs.js:488
@@ -1502,7 +1502,7 @@ Entropy Incarnate,text,Enemy: Staff of Silenus,js/npcs.js:316
 Entry deleted. You can undo it for 7 days.,text,,js/ledger/5-events.js:83
 Entry restored.,text,,js/ledger/5-events.js:235
 Enveloping Horror,text,Enemy: Trylogog Swarm; Enemy: Omniphagous Fungi,js/npcs.js:189 js/npcs.js:305
-Equipment,text,Catalog,js/catalog.js:337 js/home.js:437
+Equipment,text,Catalog,js/catalog.js:337 js/home.js:440
 erased {date},text,,js/ledger/3-render.js:254
 Errors,text,,js/admin.js:94
 Errors cleared.,text,,js/admin.js:167
@@ -1638,7 +1638,7 @@ Fine Clothing,text,Catalog,js/catalog.js:252
 Fine Heavy Clothes,text,House rule: universalAmmo,js/house-rules.js:12
 Finest Mind Goes Missing!,text,Adventure: tf-mind,js/adventures.js:38
 Fingerprint Kit,text,Catalog,js/catalog.js:252
-"Finish a campaign, and GM tools for the owner",text,What's new: 2026-10-24-finish,js/whatsnew.js:75
+"Finish a campaign, and GM tools for the owner",text,What's new: 2026-10-24-finish,js/whatsnew.js:79
 Finish the campaign,text,,js/ledger/6-gm.js:372
 Finished,text,,js/ledger/6-gm.js:94
 Finisher (+1 damage per injury the target has). Barb (2+ successes hooks the target; freeing them takes breaking the line with a complex Agility or Wits action). Haul In (a complex Athletics action pulls a hooked target 5 ft per die).,text,Catalog: Harpoon,js/catalog.js:237
@@ -1650,7 +1650,7 @@ Fire and explosives ignore Formless Form.,text,Enemy: Shoggoth,js/npcs.js:181
 Fire deals it 1 extra damage.,text,Enemy: Wespling,js/npcs.js:703
 "Fire or heat deals it 1 extra damage, and its grey flesh doesn’t reduce it.",text,Enemy: Child of Blood,js/npcs.js:559
 "Fire, enchanted weapons and faith or spell knacks ignore its shroud.",text,Enemy: Mummy,js/npcs.js:451
-Firebase isn’t set up for this page.,text,,js/admin.js:177 js/home.js:624
+Firebase isn’t set up for this page.,text,,js/admin.js:177 js/home.js:627
 Firebase refused that change (permission-denied). Check that the rules are up to date.,text,,js/ledger/5-events.js:189
 Firebase refused that. Publish the updated rules (see README) and use the master key.,text,,js/ledger/6-gm.js:18
 Firebase refused that. Publish the updated rules (see README).,text,,js/ledger/3-render.js:133
@@ -1718,9 +1718,9 @@ Frank Cox,text,Adventure: am-thrice; Enemy: Frank Cox,js/adventures.js:88 js/adv
 "Free passage for you and your allies on that captain’s ship when it’s in port, advantage to charter it, and a charter even when you can’t pay as usual.",text,"Ritual, relic or favor: Favor of a Captain",js/extras.js:88
 "Free passage on any Corsair ship from a Dreamlands port, advantage to charter one, and a captain may take a charter even when you can’t pay as usual.",text,"Ritual, relic or favor: Favor of the Corsairs of Leng",js/extras.js:84
 "Free passage on the Mississippi for you and allies while the captain is in port, short detours (under a day), or up to 200 lb of cargo instead.",text,"Ritual, relic or favor: Steamboat Captain’s Favor",js/extras.js:64
-free reloads,text,,js/home.js:434
-Free reloads,text,,js/home.js:461
-Free reloads.,text,,js/home.js:434
+free reloads,text,,js/home.js:437
+Free reloads,text,,js/home.js:464
+Free reloads.,text,,js/home.js:437
 Free tier 1 knack,text,,js/ledger/4-creator.js:153
 "Free, no ads. An unofficial fan project, not affiliated with Edge Studio or Fantasy Flight Games. You’ll need the <a href=""https://store.asmodee.com/products/arkham-horror-rpg-core-rulebook"" target=""_blank"" rel=""noopener"">Core Rulebook</a> to play. <a href=""help.html"">How it works</a>",text,,js/home.js:173
 French Hill,text,Adventure: tf-wood,js/adventures.js:55
@@ -1774,7 +1774,7 @@ Ghoul Priest,text,Adventure: sn-ride; Enemy: Ghoul Priest,js/adventures.js:124 j
 Ghoul Shepherd,text,Enemy: Ghoul Priest,js/npcs.js:137
 Giant Creature of the Deep,text,Enemy: Deep One Bull,js/npcs.js:242
 Gilded Nightmare,text,Adventure: dk-fortune,js/adventures.js:147
-Give the campaign a name.,text,,js/home.js:362 js/home.js:556
+Give the campaign a name.,text,,js/home.js:365 js/home.js:559
 Give up this investigator,text,,js/ledger/3-render.js:86
 Gladys Pickman,text,Adventure: dk-manifest; Enemy: Gladys Pickman,js/adventures.js:137 js/npcs.js:598
 "Gladys Pickman gets you a meeting with nearly anyone in Kingsport, or into an exclusive event, and you have advantage on complex Presence or Wits actions there to learn things or ask for help.",text,"Ritual, relic or favor: Favor of the Pickman Family",js/extras.js:92
@@ -1794,8 +1794,10 @@ GM PIN removed. The next GM can set their own.,text,,js/ledger/5-events.js:186
 GM PIN set,text,,js/ledger/5-events.js:183
 GM PIN set. The GM tools are unlocked on this device.,text,,js/ledger/5-events.js:183
 GM tools unlocked on this device.,text,,js/ledger/5-events.js:184
-"GMs can add their own enemies with a name, type, notes and a picture, give pictures to the people the party meets, and let one enemy card stand for a group with Encountered and Defeated counters. Enemies marked dead stay in the Journal.",text,What's new: 2026-10-24-enemies,js/whatsnew.js:73
-"GMs can now add all 51 creatures from The Thompson Files, with their dice pools, abilities and page numbers. A new Adventures section in the GM tab lists the published adventures from the books your group owns: a short summary, scenes to tick off, and a Start this adventure button that sets everything up, hidden until you show it. Players see which adventures you’ve played in the Journal.",text,What's new: 2026-11-25-thompson,js/whatsnew.js:44
+"GMs can add their own enemies with a name, type, notes and a picture, give pictures to the people the party meets, and let one enemy card stand for a group with Encountered and Defeated counters. Enemies marked dead stay in the Journal.",text,What's new: 2026-10-24-enemies,js/whatsnew.js:77
+"GMs can now add all 51 creatures from The Thompson Files, with their dice pools, abilities and page numbers. A new Adventures section in the GM tab lists the published adventures from the books your group owns: a short summary, scenes to tick off, and a Start this adventure button that sets everything up, hidden until you show it. Players see which adventures you’ve played in the Journal.",text,What's new: 2026-11-25-thompson,js/whatsnew.js:48
+GMs can now rename the campaign and change its picture.,text,What's new: 2026-12-27-gm-name-picture,js/whatsnew.js:11
+GMs can rename the campaign,text,What's new: 2026-12-27-gm-name-picture,js/whatsnew.js:10
 Gnorri,text,Enemy: Gnorri,js/npcs.js:253
 Go to My campaigns,text,,js/ledger/3-render.js:417
 Going in for the Kill,text,Enemy: Spider of Leng,js/npcs.js:686
@@ -1939,7 +1941,7 @@ House rule,text,,js/ledger/3-render.js:170
 House rule. Counts as flowing clothing: reroll a reaction to avoid a ranged attack once.,text,House rule: universalAmmo,js/house-rules.js:13
 House rule. Counts as heavy clothing and fine clothing: −1 damage from melee attacks (minimum 1).,text,House rule: universalAmmo,js/house-rules.js:12
 House rule. Free reloads.,text,House rule: Slingshot,js/house-rules.js:5
-House rules,text,,js/home.js:443 js/home.js:445 js/ledger/3-render.js:58 js/ledger/3-render.js:305
+House rules,text,,js/home.js:446 js/home.js:448 js/ledger/3-render.js:58 js/ledger/3-render.js:305
 House rules off for the party.,text,,js/ledger/5-events.js:65
 House rules on for the party.,text,,js/ledger/5-events.js:65
 Hoverer,text,Enemy: Staff of Silenus,js/npcs.js:314
@@ -1982,7 +1984,7 @@ If It Bleeds…,text,Catalog,js/catalog.js:48
 If it can’t move toward the fountain: everyone else except other children and abominations passes a Resolve reaction or suffers 1 horror.,text,Enemy: Enthralled Child,js/npcs.js:741
 "If it’s helpless or unaware, a very difficult Agility action drives an iron or obsidian nail into the back of its neck: while it stays, it’s human and loses Eternal and Undying.",text,Enemy: Pontianak,js/npcs.js:285
 "If its tree is cut down without the proper ritual, it’s trapped in the wood with a horror dice limit of 7 that can’t drop.",text,Enemy: Iroko Spirit,js/npcs.js:371
-"If that email has an account, a reset link is on its way.",text,,js/home.js:341
+"If that email has an account, a reset link is on its way.",text,,js/home.js:344
 "If the only allies within 50 ft are wounded, you may reroll one die on any complex action or reaction.",text,Catalog,js/catalog.js:83
 "If this policy changes, the date at the top will change with it. Questions? Use the <a href=""./?contact=1&amp;topic=privacy"">contact form</a>.",text,,privacy.html:84
 If you decline it,text,,js/ledger/3-render.js:450
@@ -2001,7 +2003,7 @@ Immune to Death,text,Enemy: The Dreaming Child,js/npcs.js:754
 "Immune to injuries from poison, venom or disease.",text,Enemy: Hornfrog,js/npcs.js:751
 Improve {skill},text,,js/ledger/3-render.js:165
 Improved Come and Get Me,text,Catalog,js/catalog.js:41
-"Improved Portuguese translation, plus a fix to the stick of dynamite’s range.",text,What's new: 2026-11-28-portuguese,js/whatsnew.js:19
+"Improved Portuguese translation, plus a fix to the stick of dynamite’s range.",text,What's new: 2026-11-28-portuguese,js/whatsnew.js:23
 Improved Tracker,text,Catalog,js/catalog.js:49
 Improvisation,text,Enemy: Lola Hayes,js/npcs.js:586
 Improvised Shield,text,Catalog,js/catalog.js:250
@@ -2028,9 +2030,9 @@ In the Central Business District,text,Adventure: sn-guitar,js/adventures.js:120
 In the Central Market district,text,Adventure: tf-market,js/adventures.js:37
 "In the Dreamlands, by the sea",text,Adventure: km-leap,js/adventures.js:222
 "In the Dreamlands, when someone within 100 ft uses a spell or inspiration ability, a Lore reaction makes it fail; then he suffers 1 horror.",text,Enemy: Luke Robinson,js/npcs.js:608
-"In the GM tab, name the current adventure next to the scene. Clues you reveal, enemies you show and people the party meets are then filed under that adventure and the session, and the top of the Journal lets everyone switch between This session, This adventure and Everything.",text,What's new: 2026-11-12-adventure,js/whatsnew.js:59
+"In the GM tab, name the current adventure next to the scene. Clues you reveal, enemies you show and people the party meets are then filed under that adventure and the session, and the top of the Journal lets everyone switch between This session, This adventure and Everything.",text,What's new: 2026-11-12-adventure,js/whatsnew.js:63
 "In the Library, with the Claws",text,Adventure: dk-ulthar,js/adventures.js:183
-"In Tomes, relics & debts, pick any of the Core Rulebook’s tomes to see its rarity, knowledge bonus and spells in short, and mark when the investigator can read it. Tomes appear on the printable sheet too. GMs also get the creatures from the book’s adventure in the enemy list.",text,What's new: 2026-11-12-tomes,js/whatsnew.js:63
+"In Tomes, relics & debts, pick any of the Core Rulebook’s tomes to see its rarity, knowledge bonus and spells in short, and mark when the investigator can read it. Tomes appear on the printable sheet too. GMs also get the creatures from the book’s adventure in the enemy list.",text,What's new: 2026-11-12-tomes,js/whatsnew.js:67
 In-game date,text,,js/ledger/6-gm.js:449
 Incarnation of Ekwensu,text,Enemy: Incarnation of Ekwensu,js/npcs.js:359
 Incendiary Fervor,text,Enemy: Queen’s Knight,js/npcs.js:223
@@ -2048,8 +2050,8 @@ Injuries &amp; traumas,text,,js/ledger/3-render.js:209
 Injuries from straining yourself use 1d3 instead of 1d6 on the injury table.,text,Catalog,js/catalog.js:126
 "Injuries: roll at the table, then pick the result. A fall of 10 ft or more rolls 1d3 on the table instead of 1d6, plus 1d3 for every 10 ft beyond the first. Fire, lack of air, poison and disease give one of the unique injuries instead (<b>Burned</b>, <b>Choking</b> or <b>Sickened</b>): they add 1 to later injury rolls like any other injury, and a third of the same one is fatal.",text,,help.html:94
 Injury,text,Catalog,js/catalog.js:329
-injury {n},text,,js/home.js:434 js/ledger/4-creator.js:167 js/ledger/6-gm.js:278
-Injury rating,text,,js/home.js:460 js/ledger/3-render.js:175 js/ledger/6-gm.js:227
+injury {n},text,,js/home.js:437 js/ledger/4-creator.js:167 js/ledger/6-gm.js:278
+Injury rating,text,,js/home.js:463 js/ledger/3-render.js:175 js/ledger/6-gm.js:227
 Injury: {injury},text,,js/ledger/2-rules.js:33
 Inside a campaign,text,,help.html:41 help.html:87
 Insight,text,Catalog,js/catalog.js:324 js/ledger/3-render.js:44 js/ledger/3-render.js:199 js/ledger/6-gm.js:224
@@ -2099,13 +2101,13 @@ Investigators near her have advantage on complex Knowledge actions.,text,Enemy: 
 Investigators who haven’t spent real time in Louisiana have disadvantage on complex Presence or Intuition actions aimed at it.,text,Enemy: Bayou Folk,js/npcs.js:532
 "Investigators you made in someone else's campaign belong to that campaign's story, so the owner may keep the sheet after you leave unless you ask for it to be removed.",text,,privacy.html:79
 Investigators’ turn,text,,js/ledger/6-gm.js:66 js/ledger/6-gm.js:404
-Invite cancelled.,text,,js/home.js:611
-Invite declined.,text,,js/home.js:610
-Invite link,text,,js/home.js:274 js/home.js:315
-Invite link ready.,text,,js/home.js:544
-Invite players,text,,js/home.js:314
-Invite saved for {email}. Let them know to sign in with that email.,text,,js/home.js:517
-Invited,text,,js/home.js:319
+Invite cancelled.,text,,js/home.js:614
+Invite declined.,text,,js/home.js:613
+Invite link,text,,js/home.js:274 js/home.js:318
+Invite link ready.,text,,js/home.js:547
+Invite players,text,,js/home.js:317
+Invite saved for {email}. Let them know to sign in with that email.,text,,js/home.js:520
+Invited,text,,js/home.js:322
 "Invites by email, the GM and house rules are in the campaign’s Settings.",text,,js/home.js:275
 "Invites, reminders, notifications and the Apple Calendar link need an account.",text,,help.html:62
 Inviting players,text,,help.html:41 help.html:77
@@ -2136,14 +2138,14 @@ Its tendril or bite attacks roll extra dice equal to the target’s current horr
 "Its thick hide doesn’t reduce damage from magic (spells, enchanted weapons).",text,Enemy: The Jersey Devil,js/npcs.js:325
 "Its Wits, Presence, Intuition, Knowledge, Resolve and Lore equal its creator’s.",text,Enemy: Basic Dream Beast,js/npcs.js:760
 Johnson Universal Spare Tire Lock,text,Catalog,js/catalog.js:262
-Join {name},text,,js/home.js:608
+Join {name},text,,js/home.js:611
 Join campaign,text,,js/home.js:226 js/home.js:236
-Join my Arkham campaign “{name}”,text,,js/home.js:608
+Join my Arkham campaign “{name}”,text,,js/home.js:611
 Joined {when} · last seen {seen} · owns {owns} · in {inn},text,,js/admin.js:121
 Joined from {campaign},text,,js/ledger/4-creator.js:39
 Jonas’s half sister; Wally’s mother,text,Adventure: km-harbor,js/adventures.js:215
 Journal,text,,js/ledger/3-render.js:29 help.html:113
-Journal by adventure and session,text,What's new: 2026-11-12-adventure,js/whatsnew.js:57
+Journal by adventure and session,text,What's new: 2026-11-12-adventure,js/whatsnew.js:61
 Just a Child,text,Enemy: Enthralled Child,js/npcs.js:740
 "Just after molting it loses Major NPC and Chitin Guard, with a dice pool maximum of 2.",text,Enemy: Neph,js/npcs.js:667
 Just fixing a mistake (free),text,,js/ledger/3-render.js:317
@@ -2161,7 +2163,7 @@ Killing Blow,text,Catalog,js/catalog.js:139
 Kingsport and the Dreamlands,text,Adventure: km-silk,js/adventures.js:223
 Kingsport harbour,text,,js/demo.js:5 js/demo.js:50
 Kingsport mysteries,text,"Enemy: Woodward Heir; Enemy: The Fortune Teller; Enemy: Mutated Deep One; Enemy: Phoebe Nikolaou, Emergent Witch",js/npcs.js:616 js/npcs.js:621 js/npcs.js:626 js/npcs.js:632 js/npcs.js:637 js/npcs.js:642 js/npcs.js:647 js/npcs.js:653
-Kingsport Mysteries,text,Adventure: km; What's new: 2026-11-28-kingsport-mysteries,js/adventures.js:10 js/whatsnew.js:22
+Kingsport Mysteries,text,Adventure: km; What's new: 2026-11-28-kingsport-mysteries,js/adventures.js:10 js/whatsnew.js:26
 "Kingsport’s children are leaping from the cliffs into a sea cave and landing unharmed. A struggling stage magician hires the investigators to learn the trick, but a Dreamlands sorcerer is trapping the children’s dreaming selves in an endless fall, with a twelve-year-old girl forced to help her.",text,Adventure: km-leap,js/adventures.js:218
 Kiss of Brine,text,Tome: Tome of Oceiros,js/tomes.js:51
 kit,text,,js/ledger/2-rules.js:76
@@ -2203,9 +2205,9 @@ Lead veterinarian at the Fuller Animal Hospital and Aquarium,text,Adventure: km-
 Leap,text,Enemy: Ghast,js/npcs.js:682
 Leap of Faith,text,Adventure: km-leap; Enemy: Professor Ostrov; Enemy: Isellia; Enemy: Billie Adler,js/adventures.js:217 js/npcs.js:801 js/npcs.js:805 js/npcs.js:810
 Leather,text,Catalog,js/catalog.js:318
-Leave “{name}”? You’ll need a new invite to come back.,text,,js/home.js:323
-Leave campaign,text,,js/home.js:323
-Leave this campaign…,text,,js/home.js:323
+Leave “{name}”? You’ll need a new invite to come back.,text,,js/home.js:326
+Leave campaign,text,,js/home.js:326
+Leave this campaign…,text,,js/home.js:326
 Leaves,text,,js/ledger/3-render.js:374
 Leeching Longing,text,Enemy: Heads of the Shadow Worm,js/npcs.js:195
 Leg Swipe,text,Enemy: Web-spinner,js/npcs.js:724
@@ -2216,10 +2218,10 @@ Leo De Luca,text,Enemy: Leo De Luca,js/npcs.js:540
 Leo Sayre,text,Adventure: km-harbor; Enemy: Leo Sayre,js/adventures.js:215 js/npcs.js:768
 "Leo Sayre, Half-Transformed",text,"Adventure: km-harbor; Enemy: Leo Sayre, Half-Transformed",js/adventures.js:214 js/npcs.js:773
 "Leo’s father, back after six years lost at sea",text,Adventure: km-harbor,js/adventures.js:215
-Let me edit every investigator,text,,js/home.js:298 help.html:69 help.html:152
-Let me use the GM tools,text,,js/home.js:298 js/ledger/1-state.js:138 help.html:69
+Let me edit every investigator,text,,js/home.js:302 help.html:69 help.html:152
+Let me use the GM tools,text,,js/home.js:302 js/ledger/1-state.js:138 help.html:69
 Let players see the dice pools of enemies you show,text,,js/ledger/6-gm.js:407
-Let the GM edit every investigator,text,,js/home.js:298 js/ledger/1-state.js:134 help.html:69 help.html:152
+Let the GM edit every investigator,text,,js/home.js:302 js/ledger/1-state.js:134 help.html:69 help.html:152
 Let the Party Begin!,text,Adventure: sn-krewe,js/adventures.js:93
 Letter (8.5 × 11 in),text,Catalog,js/catalog.js:318
 Leylines; other worlds in general,text,Tome: Archive of Conduits,js/tomes.js:7
@@ -2243,7 +2245,7 @@ Limit reached for tier {tier}.,text,,js/ledger/4-creator.js:196
 Limit reached: {n} tier {tier} knacks.,plural,,js/ledger/2-rules.js:65 js/ledger/5-events.js:252
 Linguist,text,Catalog,js/catalog.js:141
 Linguist; planning the ritual,text,Adventure: tf-wood,js/adventures.js:54
-Link copied.,text,,js/home.js:607
+Link copied.,text,,js/home.js:610
 Listeners become infatuated and easily distracted.,text,Tome: Music for Jazz Ensemble,js/tomes.js:79
 Listeners grow calm and relaxed; some are struck by sudden melancholy or tears.,text,Tome: Music for Jazz Ensemble,js/tomes.js:77
 "Listeners grow enraged at someone they already disliked, or at whoever they’re incited against.",text,Tome: Music for Jazz Ensemble,js/tomes.js:78
@@ -2255,7 +2257,7 @@ Loaded {time},text,,js/admin.js:96
 Loading the sheet…,text,,print.html:11
 Loading users and campaigns…,text,,js/admin.js:88
 Loading your account…,text,,js/home.js:22
-Loading…,text,,js/admin.js:85 js/home.js:62 js/home.js:106 js/home.js:443 js/ledger/3-render.js:264 index.html:45 admin.html:39
+Loading…,text,,js/admin.js:85 js/home.js:62 js/home.js:106 js/home.js:446 js/ledger/3-render.js:264 index.html:45 admin.html:39
 Local Knowledge,text,Enemy: Gladys Pickman,js/npcs.js:600
 Local Official,text,Enemy: Local Official,js/npcs.js:590
 Locate Dreamlands Gate,text,Tome: My Steps in Dreaming Lands,js/tomes.js:89
@@ -2272,7 +2274,7 @@ Lodge aspirant; a dropout and schemer,text,Adventure: am-thrice,js/adventures.js
 Lodging,text,Catalog,js/catalog.js:337 js/ledger/3-render.js:224
 Lola Hayes,text,Adventure: sn-krewe; Enemy: Lola Hayes,js/adventures.js:95 js/npcs.js:584
 Lola’s assistant; secretly leads the Krewe of the Veiled King,text,Adventure: sn-krewe,js/adventures.js:95
-Longer session summaries,text,What's new: 2026-11-12-recap,js/whatsnew.js:65
+Longer session summaries,text,What's new: 2026-11-12-recap,js/whatsnew.js:69
 Longing,text,,js/ledger/1-state.js:86
 Lord of Spirits,text,Enemy: Hantu Tiga Ganda,js/npcs.js:293
 Lore,text,Catalog,js/catalog.js:268 js/ledger/1-state.js:20 js/ledger/6-gm.js:276
@@ -2317,8 +2319,8 @@ Magnifying glass,text,,js/demo.js:5 js/demo.js:19
 Magnifying Glass,text,Catalog,js/catalog.js:252
 main page,text,,js/admin.js:86
 Major NPC,text,Enemy; Enemy: Incarnation of Ekwensu; Enemy: Iroko Spirit; Enemy: Ugoamadioha,js/npcs.js:8 js/npcs.js:360 js/npcs.js:368 js/npcs.js:380 js/npcs.js:458
-Make a new link,text,,js/home.js:315 help.html:80
-Make GM,text,,js/home.js:306
+Make a new link,text,,js/home.js:318 help.html:80
+Make GM,text,,js/home.js:309
 Make Things Worse,text,Enemy: Witness of Chaos,js/npcs.js:391
 "Makes it the current adventure and adds its enemies, people and places, all hidden until you show them.",text,,js/ledger/6-gm.js:107
 Makes the society’s hatpins,text,Adventure: km-silk,js/adventures.js:227
@@ -2376,9 +2378,9 @@ Medical supply bag: +1 success on successful healing actions.,text,Enemy: Healer
 Meeting About Murder,text,Adventure: km-harbor,js/adventures.js:213
 Meeting with Lilah,text,Adventure: km-harbor,js/adventures.js:213
 Melee,text,Catalog; Enemy: Cultist; Enemy: Cult Leader; Enemy: Drifter,js/catalog.js:330 js/npcs.js:59 js/npcs.js:64 js/npcs.js:68 js/npcs.js:71 js/npcs.js:77 js/npcs.js:88 js/npcs.js:91 js/npcs.js:94 js/npcs.js:102 js/npcs.js:110 js/npcs.js:121
-Melee Combat,text,Catalog,js/catalog.js:205 js/catalog.js:268 js/catalog.js:330 js/demo.js:5 js/home.js:459 js/ledger/1-state.js:18 js/ledger/1-state.js:20 js/ledger/3-render.js:352 js/ledger/4-creator.js:167
+Melee Combat,text,Catalog,js/catalog.js:205 js/catalog.js:268 js/catalog.js:330 js/demo.js:5 js/home.js:462 js/ledger/1-state.js:18 js/ledger/1-state.js:20 js/ledger/3-render.js:352 js/ledger/4-creator.js:167
 Member,text,,js/ledger/3-render.js:78 js/ledger/4-creator.js:118
-Members,text,,js/home.js:228 js/home.js:304 js/ledger/7-boot.js:23
+Members,text,,js/home.js:228 js/home.js:307 js/ledger/7-boot.js:23
 "Members of a campaign can see its investigator sheets, Journal and anything the GM has shown to players. Only the GM can see the GM's private material, such as notes and hidden enemies and clues.",text,,privacy.html:63
 "Members of an eccentric fashion club are falling ill with a cold fever and vanishing, and two sisters have been gone for days. The trail leads through the club’s workshop into the Dreamlands, where the sisters have spent what feels like years holding back a priest of Silenus and her Hune-Mists.",text,Adventure: km-silk,js/adventures.js:224
 Memory of the Pond,text,Enemy: Witches of Boons and Blights,js/npcs.js:798
@@ -2435,7 +2437,7 @@ Multiclassed into {trait} (20 XP): dice pool max {n},text,,js/ledger/2-rules.js:
 Multiclassed within {archetype},text,,js/ledger/3-render.js:324
 "Multiclassed within {trait} (20 XP): dice pool max {n}, more knacks",text,,js/ledger/2-rules.js:58
 Multiclassed: {archetype},text,,js/ledger/3-render.js:324
-Multiclassing and unique injuries,text,What's new: 2026-10-19-multiclass,js/whatsnew.js:81
+Multiclassing and unique injuries,text,What's new: 2026-10-19-multiclass,js/whatsnew.js:85
 "Multiclassing opens at {at} XP spent ({n} to go): 20 XP for +1 dice pool max and a second archetype, or more knacks in your own.",text,,js/ledger/3-render.js:327
 Multiclassing opens once {n} XP has been spent.,text,,js/ledger/2-rules.js:53
 "Multiclassing: once an investigator has spent 125 XP, the XP section offers <b>Multiclass · 20 XP</b>. It raises the dice pool maximum by 1 (on the sheet, the party view and the printable sheet) and adds either a second archetype, whose knacks and skill limits become available too, or, staying in the same archetype, room for 2 more tier 1 knacks and 1 more of tiers 2 to 4. The owner, or a GM allowed to edit every investigator, can undo it.",text,,help.html:95
@@ -2462,14 +2464,14 @@ Musician,text,Archetype: Musician,js/catalog.js:17 js/ledger/1-state.js:21 help.
 Must be retrieved after the attack,text,Enemy: Neph,js/npcs.js:668
 Mutated Deep One,text,Adventure: dk-deep; Enemy: Mutated Deep One,js/adventures.js:154 js/npcs.js:626
 Mutated Limb,text,Enemy: Thrall of Yog-Sothoth,js/npcs.js:399
-My campaign,text,,js/home.js:393 js/home.js:567 js/home.js:640 js/localdb.js:92
+My campaign,text,,js/home.js:396 js/home.js:570 js/home.js:643 js/localdb.js:92
 My campaigns,text,,js/home.js:276 help.html:49 help.html:61 help.html:142 help.html:158
 Mysteries of East Asia,text,Enemy: Uncanny Shadow; Enemy: Hungry Ghost; Enemy: Penanggal; Enemy: Pontianak,js/npcs.js:268 js/npcs.js:273 js/npcs.js:276 js/npcs.js:281 js/npcs.js:287 js/npcs.js:290
 Mystic,text,Archetype: Mystic,js/catalog.js:11 js/ledger/1-state.js:21
 Mystic Chisel,text,"Ritual, relic or favor: Mystic Chisel",js/extras.js:44
 Mystic Projectile,text,Enemy: The Dreaming Child,js/npcs.js:758
 Mystic Sextant,text,"Ritual, relic or favor: Mystic Sextant",js/extras.js:46
-Name,text,,js/home.js:458 js/home.js:459 js/home.js:462 js/ledger/6-gm.js:319 js/ledger/6-gm.js:411
+Name,text,,js/home.js:461 js/home.js:462 js/home.js:465 js/ledger/6-gm.js:319 js/ledger/6-gm.js:411
 Name (A–Z),text,,js/admin.js:109
 Name (optional),text,,js/avatar.js:113
 Name the investigator,text,,js/ledger/4-creator.js:79
@@ -2508,36 +2510,36 @@ Never Give Up,text,Catalog,js/catalog.js:43
 Never Lost,text,Enemy: Gnorri,js/npcs.js:254
 Never slowed by terrain or doors. Can’t be injured.,text,Enemy,js/npcs.js:21
 Never without a Muse,text,Catalog,js/catalog.js:96
-New,text,What's new; What's new: 2026-10-19-multiclass,js/whatsnew.js:4 js/whatsnew.js:101 js/whatsnew.js:104 js/whatsnew.js:106 help.html:171
+New,text,What's new; What's new: 2026-10-19-multiclass,js/whatsnew.js:4 js/whatsnew.js:105 js/whatsnew.js:108 js/whatsnew.js:110 help.html:171
 New campaign,text,,js/home.js:241 js/home.js:258
 New GM PIN,text,,js/ledger/3-render.js:295 js/ledger/3-render.js:297
 New investigator,text,,help.html:50 help.html:103
 New Jersey,text,Adventure: tf-devil,js/adventures.js:44
-New link made. The old one no longer works.,text,,js/home.js:544
+New link made. The old one no longer works.,text,,js/home.js:547
 New passcode,text,,js/ledger/3-render.js:104
 New session,text,,js/ledger/3-render.js:114
 New session started for everyone.,text,,js/ledger/5-events.js:37
 New session: insight refilled,text,,js/ledger/2-rules.js:44
 "New session: insight refilled, habitual and lucky items ready.",text,,js/ledger/5-events.js:118
 New username,text,,js/admin.js:117
-"New: add the Core Rulebook’s tomes to a sheet, with their spells in short.",text,What's new: 2026-11-12-tomes,js/whatsnew.js:62
-New: an Encounter tab puts the investigators and the enemies in one place during a fight.,text,What's new: 2026-11-12-enctab,js/whatsnew.js:54
-"New: Arkham Mysteries’ adventures, enemies and tome for GMs.",text,What's new: 2026-11-25-arkham-mysteries,js/whatsnew.js:35
-New: copy your house rules from one campaign to another.,text,What's new: 2026-12-26-copy-house-rules,js/whatsnew.js:11
-"New: Dreams of Kingsport, with the Dreamer archetype, Dreamlands foes, favors, relics and adventures.",text,What's new: 2026-11-27-kingsport,js/whatsnew.js:27
-"New: keep your own list of the adventures you’ve played, in any campaign or none.",text,What's new: 2026-11-25-played,js/whatsnew.js:39
-New: Kingsport Mysteries’ three adventures and their enemies and allies for GMs.,text,What's new: 2026-11-28-kingsport-mysteries,js/whatsnew.js:23
-"New: plan purchases with a shopping list, and undo any purchase.",text,What's new: 2026-11-08-shopping,js/whatsnew.js:69
-"New: Songs of New Orleans, with the Musician archetype, rituals, favors, gear, enemies and adventures.",text,What's new: 2026-11-27-new-orleans,js/whatsnew.js:31
-"New: spend dice, take damage, mark ammo and add injuries right on the Encounter tab.",text,What's new: 2026-11-15-fight,js/whatsnew.js:47
-"New: the GM can name the current adventure, and the Journal can show just this adventure or this session.",text,What's new: 2026-11-12-adventure,js/whatsnew.js:58
-"New: The Thompson Files’ creatures and adventures for GMs, plus a Books we own setting.",text,What's new: 2026-11-25-thompson,js/whatsnew.js:43
+"New: add the Core Rulebook’s tomes to a sheet, with their spells in short.",text,What's new: 2026-11-12-tomes,js/whatsnew.js:66
+New: an Encounter tab puts the investigators and the enemies in one place during a fight.,text,What's new: 2026-11-12-enctab,js/whatsnew.js:58
+"New: Arkham Mysteries’ adventures, enemies and tome for GMs.",text,What's new: 2026-11-25-arkham-mysteries,js/whatsnew.js:39
+New: copy your house rules from one campaign to another.,text,What's new: 2026-12-26-copy-house-rules,js/whatsnew.js:15
+"New: Dreams of Kingsport, with the Dreamer archetype, Dreamlands foes, favors, relics and adventures.",text,What's new: 2026-11-27-kingsport,js/whatsnew.js:31
+"New: keep your own list of the adventures you’ve played, in any campaign or none.",text,What's new: 2026-11-25-played,js/whatsnew.js:43
+New: Kingsport Mysteries’ three adventures and their enemies and allies for GMs.,text,What's new: 2026-11-28-kingsport-mysteries,js/whatsnew.js:27
+"New: plan purchases with a shopping list, and undo any purchase.",text,What's new: 2026-11-08-shopping,js/whatsnew.js:73
+"New: Songs of New Orleans, with the Musician archetype, rituals, favors, gear, enemies and adventures.",text,What's new: 2026-11-27-new-orleans,js/whatsnew.js:35
+"New: spend dice, take damage, mark ammo and add injuries right on the Encounter tab.",text,What's new: 2026-11-15-fight,js/whatsnew.js:51
+"New: the GM can name the current adventure, and the Journal can show just this adventure or this session.",text,What's new: 2026-11-12-adventure,js/whatsnew.js:62
+"New: The Thompson Files’ creatures and adventures for GMs, plus a Books we own setting.",text,What's new: 2026-11-25-thompson,js/whatsnew.js:47
 Newest first,text,,js/admin.js:109
 Next picture,text,,js/avatar.js:79
 Next session,text,,js/home.js:228 js/home.js:283 js/ledger/3-render.js:36 js/ledger/6-gm.js:380 help.html:105 help.html:120
-Next session cleared.,text,,js/home.js:585 js/ledger/6-gm.js:504
-Next session set for {when}.,text,,js/home.js:554 js/ledger/6-gm.js:503
-"Next to Party, the Encounter tab shows every investigator (dice, horror and injuries) beside the enemies the GM is showing, under the scene and turn tracker. Tap an investigator to open their sheet. Enemies that are dead or out drop off but stay in the Journal.",text,What's new: 2026-11-12-enctab,js/whatsnew.js:55
+Next session cleared.,text,,js/home.js:588 js/ledger/6-gm.js:504
+Next session set for {when}.,text,,js/home.js:557 js/ledger/6-gm.js:503
+"Next to Party, the Encounter tab shows every investigator (dice, horror and injuries) beside the enemies the GM is showing, under the scene and turn tracker. Tap an investigator to open their sheet. Enemies that are dead or out drop off but stay in the Journal.",text,What's new: 2026-11-12-enctab,js/whatsnew.js:59
 "Next turn, spend half your dice moving away from all opponents by the safest route.",text,Catalog,js/catalog.js:194
 "Next turn, you can’t interact with, respond to or attack anything supernatural.",text,Catalog,js/catalog.js:200
 "Next, {name} moves over to your account.",text,,js/home.js:205
@@ -2561,7 +2563,7 @@ No extra reloads left for {weapon}.,text,,js/ledger/2-rules.js:82
 No extra reloads left on any gun.,text,,js/ledger/2-rules.js:82
 No feedback matches.,text,,js/admin.js:129
 No feedback yet.,text,,js/admin.js:129
-No GM for now.,text,,js/home.js:612
+No GM for now.,text,,js/home.js:615
 No GM PIN,text,,js/ledger/3-render.js:289
 No horror to remove.,text,,js/ledger/2-rules.js:21
 "No house rules yet. Add custom weapons, gear or rule changes in {settings}.",text,,js/ledger/3-render.js:303
@@ -2574,7 +2576,7 @@ No Pain,text,Enemy: Werewolf,js/npcs.js:696
 No passcode,text,,js/ledger/3-render.js:101
 No pictures yet.,text,,js/ledger/6b-gallery.js:29
 No reactions for the rest of the scene.,text,Catalog,js/catalog.js:196
-No room for more house rules here.,text,,js/home.js:489
+No room for more house rules here.,text,,js/home.js:492
 No users match.,text,,js/admin.js:110
 No weapons.,text,,js/ledger/3-render.js:178
 Nobody plays this investigator yet.,text,,js/ledger/3-render.js:82
@@ -2586,7 +2588,7 @@ None left,text,,js/ledger/3-render.js:197
 None left. Buy another for $1.00.,text,,js/ledger/2-rules.js:22
 None showing.,text,,js/ledger/6-gm.js:242
 "None yet. When a friend invites you, it’ll show up here.",text,,js/home.js:244
-None.,text,"Ritual, relic or favor: Steamboat Captain’s Favor; Ritual, relic or favor: Voodoo Practitioner’s Favor; Ritual, relic or favor: Favor of The Polks; Ritual, relic or favor: Favor of a Captain",js/extras.js:65 js/extras.js:69 js/extras.js:73 js/extras.js:89 js/extras.js:93 js/home.js:447 js/home.js:467 js/ledger/3-render.js:213 js/ledger/3-render.js:217
+None.,text,"Ritual, relic or favor: Steamboat Captain’s Favor; Ritual, relic or favor: Voodoo Practitioner’s Favor; Ritual, relic or favor: Favor of The Polks; Ritual, relic or favor: Favor of a Captain",js/extras.js:65 js/extras.js:69 js/extras.js:73 js/extras.js:89 js/extras.js:93 js/home.js:450 js/home.js:470 js/ledger/3-render.js:213 js/ledger/3-render.js:217
 Nope!,text,Catalog,js/catalog.js:84
 Nosy Questions,text,Catalog,js/catalog.js:78
 Not connected,text,,js/ledger/7-boot.js:15
@@ -2601,6 +2603,7 @@ Not enough XP for all of it.,text,,js/ledger/3-render.js:376
 Not enough XP. That costs {n}.,text,,js/ledger/4-creator.js:193 js/ledger/4-creator.js:198
 Not now,text,,js/home.js:236
 Not of This World,text,Enemy: Conglomeration of Spheres,js/npcs.js:412
+"Not only the owner: the campaign’s GM now has Settings too, where they can rename it, add or change its picture and set the next session. Invites, house rules and choosing the GM stay with the owner.",text,What's new: 2026-12-27-gm-name-picture,js/whatsnew.js:12
 Not revealed yet,text,,js/ledger/6-gm.js:294
 Not set,text,,js/avatar.js:188 js/avatar.js:189 js/ledger/6-gm.js:380
 Not Something Our Eyes Can See,text,Enemy: Servant of the Lurker,js/npcs.js:406
@@ -2616,7 +2619,7 @@ Nothing is sold or shared with anyone else.,text,,privacy.html:66
 Nothing logged for session {n}. (Recaps start from when this feature was added.),text,,js/ledger/6-gm.js:446
 Nothing matches.,text,,js/picker.js:71
 Nothing more to bring back.,text,,js/ledger/5-events.js:200
-Nothing new to copy from {name}.,text,,js/home.js:489
+Nothing new to copy from {name}.,text,,js/home.js:492
 Nothing planned yet.,text,,js/ledger/3-render.js:371
 Nothing revealed in this part of the story. Choose Everything to see the rest.,text,,js/ledger/6-gm.js:354
 Nothing revealed yet.,text,,js/ledger/6-gm.js:354
@@ -2628,7 +2631,7 @@ Nothing yet.,text,,js/ledger/3-render.js:114 js/ledger/3-render.js:266 js/ledger
 Notifications are blocked. Allow them in your browser settings.,text,,js/home.js:125
 Notifications are off for this device.,text,,js/home.js:138
 Notifications are on for this device.,text,,js/home.js:131
-Notifications are working on this device.,text,,js/home.js:596
+Notifications are working on this device.,text,,js/home.js:599
 Notifications on this device,text,,js/home.js:109
 Notifications weren’t turned on.,text,,js/home.js:125
 Now invite your players. Send them this link; they sign in and they’re in.,text,,js/home.js:273
@@ -2643,12 +2646,12 @@ Nurse at St. Mary’s Hospital,text,Adventure: am-road,js/adventures.js:83
 Obluk and the Shantak,text,Adventure: dk-quarry,js/adventures.js:189
 Occultologist,text,Enemy: Doctor Henry Armitage,js/npcs.js:104
 "Ochre robes: −2 damage (minimum 1), and it can’t be injured.",text,"Enemy: The Stranger, Herald of Hastur",js/npcs.js:583
-Off,text,,js/home.js:445 js/ledger/3-render.js:305
+Off,text,,js/home.js:448 js/ledger/3-render.js:305
 Offers a reward to stop the maiming,text,Adventure: dk-flock,js/adventures.js:161
 Offline,text,,js/ledger/7-boot.js:8 js/ledger/7-boot.js:10 js/ledger/7-boot.js:12
 Offshore Sailing Yacht,text,Catalog,js/catalog.js:258
 Omniphagous Fungi,text,Enemy: Omniphagous Fungi,js/npcs.js:303
-On,text,,js/home.js:110 js/home.js:445 js/ledger/3-render.js:305 help.html:160
+On,text,,js/home.js:110 js/home.js:448 js/ledger/3-render.js:305 help.html:160
 on {os},text,,js/admin.js:125
 "On <b>My campaigns</b>, press and hold a campaign card (or click and drag it on a computer) and drop it where you want it. Your order is saved to your account, so it's the same on every device.",text,,help.html:142
 "On a hit, disengaging from him is difficult on the target’s next turn",text,"Enemy: Wally Rigg, Unleashed",js/npcs.js:790
@@ -2664,15 +2667,15 @@ On death it bursts into a 10 ft cloud: anyone else starting a turn in it or ente
 "On first sight, and the turn after it shifts: pass a Resolve action next turn or suffer 2 horror.",text,Enemy: Hantu Tiga Ganda,js/npcs.js:292
 "On iPhone and iPad, notifications work in the installed app. Choose <b>Install app</b> in the menu under your icon, open the ledger from your home screen, then turn them on here.",text,,js/home.js:112
 On Orleans Street near Rampart,text,Adventure: sn-deep,js/adventures.js:102
-"On the Encounter tab, your investigators now have the fight controls: spend and refill dice, take damage, heal, strain, horror and insight, ammo and reloads, and adding injuries and traumas, next to their skill ratings. Your own investigators come first, and a GM who can edit every investigator gets the controls for all of them.",text,What's new: 2026-11-15-fight,js/whatsnew.js:48
+"On the Encounter tab, your investigators now have the fight controls: spend and refill dice, take damage, heal, strain, horror and insight, ammo and reloads, and adding injuries and traumas, next to their skill ratings. Your own investigators come first, and a GM who can edit every investigator gets the controls for all of them.",text,What's new: 2026-11-15-fight,js/whatsnew.js:52
 On the manor grounds,text,Adventure: dk-son,js/adventures.js:144
 On the Marigny riverfront,text,Adventure: sn-comet,js/adventures.js:114
-"On the New investigator tab, copy an investigator you play in another campaign, with their skills, knacks, XP, gear, injuries and portrait. Recent now keeps 100 entries, and Full history shows everything an investigator has done, session by session.",text,What's new: 2026-10-21-bring,js/whatsnew.js:79
+"On the New investigator tab, copy an investigator you play in another campaign, with their skills, knacks, XP, gear, injuries and portrait. Recent now keeps 100 entries, and Full history shows everything an investigator has done, session by session.",text,What's new: 2026-10-21-bring,js/whatsnew.js:83
 On the South Shore boardwalk,text,Adventure: dk-icon,js/adventures.js:168
 On this device,text,,js/home.js:250
 On this page,text,,help.html:41
 On your list,text,,js/ledger/6-gm.js:116
-"Once an investigator has spent 125 XP, the XP section offers multiclassing: +1 dice pool maximum and a second archetype or more knacks. The injury pickers now include the book’s unique injuries: Burned, Choking and Sickened.",text,What's new: 2026-10-19-multiclass,js/whatsnew.js:82
+"Once an investigator has spent 125 XP, the XP section offers multiclassing: +1 dice pool maximum and a second archetype or more knacks. The injury pickers now include the book’s unique injuries: Burned, Choking and Sickened.",text,What's new: 2026-10-19-multiclass,js/whatsnew.js:86
 "Once per encounter, a complex Melee Combat action on an engaged foe: they suffer the Sickened injury, and again at the start of each later scene unless they pass a difficult Athletics action. It lasts until they pass one, get faith or spell healing, or die.",text,Enemy: Snake Spirit,js/npcs.js:475
 "Once per encounter, a Melee Combat action gives an engaged target the Sickened injury unless they react to avoid it. Each new scene they must pass an Athletics action or be Sickened again, until cured (witch hazel poultice cures it).",text,Enemy: Children of Yig,js/npcs.js:119
 "Once per round, a complex Agility action: one engaged target passes an Agility or Athletics reaction or is entangled (no moving until they disengage). +1 die when attacking an entangled target.",text,Enemy: Web-spinner,js/npcs.js:722
@@ -2852,14 +2855,14 @@ Open {name}’s sheet,text,,js/ledger/6-gm.js:217
 Open Gate,text,Tome: Archive of Conduits,js/tomes.js:10
 "Open it from your Start menu, Dock or desktop like any other app. (Safari on a Mac: <b>File › Add to Dock</b>.)",text,,js/avatar.js:276
 Open printable sheet,text,,js/ledger/3-render.js:83 js/ledger/3-render.js:101 js/ledger/4-creator.js:176 help.html:92
-Open the ledger →,text,,js/home.js:276 js/home.js:296
+Open the ledger →,text,,js/home.js:276 js/home.js:298
 Open the ledger: {link},text,,js/avatar.js:194 js/avatar.js:202
 Open threads,text,,js/ledger/6-gm.js:318
 Opening the campaign…,text,,js/home.js:293
 "Opera-glass style, 2x magnification.",text,Catalog,js/catalog.js:252
 Optimistic,text,Catalog; Enemy: Shadows of the Labyrinth,js/catalog.js:196 js/npcs.js:200
 Optimistic · Unseen Coils,text,Enemy: Shadows of the Labyrinth,js/npcs.js:200
-Or invite by email,text,,js/home.js:317
+Or invite by email,text,,js/home.js:320
 Or show your first letter on the color you pick below.,text,,js/home.js:41
 or with email,text,,js/home.js:194
 "Ordinary clothes, often torn or bloodied. Very tough hide: −2 damage from attacks (minimum 1).",text,Enemy: Thrall of Yog-Sothoth,js/npcs.js:399
@@ -2869,7 +2872,7 @@ Ornamental Cane,text,Enemy: Irving Windermere,js/npcs.js:830
 Oscar Sullivan,text,Adventure: km-harbor; Enemy: Oscar Sullivan,js/adventures.js:215 js/npcs.js:764
 Other,text,,js/admin.js:127 js/admin.js:130 js/avatar.js:42
 Other dimensions,text,Adventure: tf-wyrm,js/adventures.js:62
-Other players’ investigators are locked to them now.,text,,js/home.js:561
+Other players’ investigators are locked to them now.,text,,js/home.js:564
 "Other signed-in users can see your username, for example on an invite. They can't see your email address.",text,,privacy.html:64
 Other tomes and notes,text,,js/ledger/3-render.js:226
 Others can stand inside it; anyone starting their turn there takes 1 damage and 1 horror that mundane armor can’t reduce.,text,Enemy: Omniphagous Fungi,js/npcs.js:305
@@ -2878,7 +2881,7 @@ Others need the passcode to edit it.,text,,js/ledger/3-render.js:101
 Out,text,,js/ledger/6-gm.js:195 help.html:90
 Out in the woods,text,Adventure: am-road,js/adventures.js:84
 Out-of-body Experience,text,Adventure: tf-wyrm,js/adventures.js:64
-Outdoors,text,Catalog,js/catalog.js:253 js/home.js:423 js/ledger/3-render.js:338 js/ledger/4-creator.js:163
+Outdoors,text,Catalog,js/catalog.js:253 js/home.js:426 js/ledger/3-render.js:338 js/ledger/4-creator.js:163
 Outgoing,text,Catalog; Enemy: Shadows of the Labyrinth,js/catalog.js:197 js/npcs.js:210
 Outgoing · Aura of Shame,text,Enemy: Shadows of the Labyrinth,js/npcs.js:210
 Over budget.,text,,js/ledger/4-creator.js:204
@@ -2941,9 +2944,9 @@ Phaserip Claws,text,Enemy: Woodward Heir,js/npcs.js:620
 Pheromonal Attraction,text,Enemy: Omniphagous Fungi,js/npcs.js:307
 "Phoebe Nikolaou, Emergent Witch",text,"Adventure: dk-flock; Enemy: Phoebe Nikolaou, Emergent Witch",js/adventures.js:160 js/npcs.js:632
 Photo,text,,js/home.js:41
-Photo saved.,text,,js/home.js:561
+Photo saved.,text,,js/home.js:564
 Physical armor doesn’t reduce it,text,Enemy: Snake Spirit,js/npcs.js:477
-Pick a date and time.,text,,js/home.js:553 js/ledger/6-gm.js:502
+Pick a date and time.,text,,js/home.js:556 js/ledger/6-gm.js:502
 Pick a subject; consult it for advantage on a related action.,text,Catalog,js/catalog.js:251
 Pick a username,text,,js/home.js:205
 Pick an extra advancement,text,,js/ledger/4-creator.js:84
@@ -2961,7 +2964,7 @@ picture,text,,js/ledger/6-gm.js:301
 Picture,text,,js/avatar.js:73
 Picture (optional),text,,js/home.js:264
 Picture deleted.,text,,js/ledger/6b-gallery.js:60
-Picture removed.,text,,js/home.js:580
+Picture removed.,text,,js/home.js:583
 Picture saved.,text,,js/home.js:213 js/ledger/6-gm.js:523
 "Pictures from your games: art, the table, your minis. Everyone in the campaign can add some.",text,,js/ledger/6b-gallery.js:17
 Piercing Tail,text,Enemy: Tindalos Alpha,js/npcs.js:436
@@ -3012,10 +3015,10 @@ Portents of Destiny,text,Tome: Prophesiae Profana,js/tomes.js:40
 Portrait of {name},text,,js/ledger/3-render.js:63
 Poses as a visiting student; really a Child of Yig,text,Adventure: am-snake,js/adventures.js:77
 Position picture,text,,js/cropper.js:20
-Position the campaign picture,text,,js/home.js:213 js/home.js:561
+Position the campaign picture,text,,js/home.js:213 js/home.js:564
 Position the face in the circle,text,,js/ledger/3-render.js:72
 Position the picture,text,,js/ledger/6-gm.js:148
-Position your photo,text,,js/home.js:561
+Position your photo,text,,js/home.js:564
 Position your picture,text,,js/cropper.js:21
 Positive,text,Catalog,js/catalog.js:326 js/catalog.js:327 js/ledger/3-render.js:318 js/ledger/4-creator.js:133
 Post {n} pictures,plural,,js/ledger/6b-gallery.js:20
@@ -3036,7 +3039,7 @@ Presence,text,Catalog,js/catalog.js:268 js/ledger/1-state.js:20 js/ledger/6-gm.j
 Preview,text,,js/home.js:265
 Previous picture,text,,js/avatar.js:78
 Prey Relocalization,text,Enemy: Summoned Viper Swarm,js/npcs.js:469
-Price $,text,,js/home.js:460 js/home.js:462
+Price $,text,,js/home.js:463 js/home.js:465
 Price of a new one,text,,js/ledger/3-render.js:189
 Price varies up to $39.25.,text,Catalog,js/catalog.js:253
 Priest of the Empty Sky,text,Adventure: km-silk; Enemy: Priest of the Empty Sky,js/adventures.js:226 js/npcs.js:839
@@ -3052,7 +3055,7 @@ Professor,text,Adventure: tf-mind; Enemy: Professor,js/adventures.js:41 js/npcs.
 Professor Ostrov,text,Adventure: km-leap; Enemy: Professor Ostrov,js/adventures.js:221 js/npcs.js:801
 "Professor Quincy Dexter invites the investigators to preview a new exhibit at the Miskatonic Museum, but a graduate student has just been found dead there. A rattlesnake skeleton in the exhibit holds a trapped and angry snake spirit, and a Child of Yig in disguise has come to free it, whatever that costs Professor Dexter.",text,Adventure: am-snake,js/adventures.js:74
 "Protected by reCAPTCHA. Google’s <a href=""https://policies.google.com/privacy"" rel=""noopener"">Privacy Policy</a> and <a href=""https://policies.google.com/terms"" rel=""noopener"">Terms</a> apply. See our <a href=""privacy.html"">privacy policy</a>.",text,,js/home.js:201
-Protection,text,Catalog; House rule: universalAmmo,js/catalog.js:250 js/catalog.js:256 js/home.js:423 js/house-rules.js:12 js/house-rules.js:13 js/ledger/3-render.js:338 js/ledger/4-creator.js:163
+Protection,text,Catalog; House rule: universalAmmo,js/catalog.js:250 js/catalog.js:256 js/home.js:426 js/house-rules.js:12 js/house-rules.js:13 js/ledger/3-render.js:338 js/ledger/4-creator.js:163
 Protector,text,Catalog; Enemy: Calvin Wright; Enemy: Tommy Muldoon,js/catalog.js:44 js/npcs.js:109 js/npcs.js:612
 Protoplasmic Body,text,Enemy: Shoggoth,js/npcs.js:181
 Psionic Creature,text,Enemy: The Mothman,js/npcs.js:330
@@ -3088,10 +3091,10 @@ Raise three skills to 5+ ({n} of 3),text,,js/ledger/4-creator.js:82
 Raises the pool limit by 1.,text,,js/ledger/3-render.js:159
 Ran it as GM,text,,js/home.js:65 help.html:127
 Ranch Hand,text,Enemy: Ranch Hand,js/npcs.js:493
-Range,text,Catalog,js/catalog.js:329 js/home.js:460 js/ledger/3-render.js:175
-range {r},text,,js/home.js:434
+Range,text,Catalog,js/catalog.js:329 js/home.js:463 js/ledger/3-render.js:175
+range {r},text,,js/home.js:437
 Ranged,text,Catalog; Enemy: Cultist; Enemy: Gangster; Enemy: Law Enforcement,js/catalog.js:330 js/npcs.js:59 js/npcs.js:71 js/npcs.js:77 js/npcs.js:80 js/npcs.js:110 js/npcs.js:121 js/npcs.js:128 js/npcs.js:153 js/npcs.js:243 js/npcs.js:256 js/npcs.js:299
-Ranged Combat,text,Catalog; House rule: Slingshot,js/catalog.js:205 js/catalog.js:268 js/catalog.js:330 js/demo.js:5 js/home.js:459 js/home.js:579 js/house-rules.js:5 js/ledger/1-state.js:18 js/ledger/1-state.js:20 js/ledger/3-render.js:352 js/ledger/4-creator.js:167
+Ranged Combat,text,Catalog; House rule: Slingshot,js/catalog.js:205 js/catalog.js:268 js/catalog.js:330 js/demo.js:5 js/home.js:462 js/home.js:582 js/house-rules.js:5 js/ledger/1-state.js:18 js/ledger/1-state.js:20 js/ledger/3-render.js:352 js/ledger/4-creator.js:167
 Rare,text,"Ritual, relic or favor: Influence; Ritual, relic or favor: Hex; Ritual, relic or favor: Imbue Charm; Ritual, relic or favor: Always Behind You",js/extras.js:13 js/extras.js:16 js/extras.js:28 js/extras.js:40 js/extras.js:42 js/extras.js:44 js/extras.js:46 js/tomes.js:7 js/tomes.js:18 js/tomes.js:31 js/tomes.js:54 js/tomes.js:74
 Rat de Bois Garou,text,Enemy: Rat de Bois Garou,js/npcs.js:572
 Rational Thinking,text,Catalog,js/catalog.js:147
@@ -3145,7 +3148,7 @@ Reload after 2 attacks. Very Hard to Find (3 successes to spot).,text,Catalog: R
 Reload after 2 shots. −2 to dice on reactions to dodge it,text,Enemy: Ranch Hand,js/npcs.js:494
 Reload after 2 shots. Very hard to find,text,Enemy: Lola Hayes,js/npcs.js:588
 Reload after each shot,text,Enemy: Priest of the Empty Sky,js/npcs.js:844
-Reload price $,text,,js/home.js:460
+Reload price $,text,,js/home.js:463
 Reloaded {weapon},text,,js/ledger/2-rules.js:83
 Reloaded {weapon} from the shared reloads,text,,js/ledger/2-rules.js:83
 Reloaded {weapon} using a reload from {src},text,,js/ledger/2-rules.js:83
@@ -3154,14 +3157,14 @@ Remind me the day before a session,text,,js/home.js:107
 Reminders &amp; notifications,text,,js/home.js:105 help.html:139
 Remington Derringer,text,Enemy: Lola Hayes,js/npcs.js:588
 Remington Model 95 Derringer,text,Catalog: Remington Model 95 Derringer,js/catalog.js:215
-Remove,text,,js/home.js:264 js/home.js:299 js/home.js:307 js/home.js:454 js/ledger/3-render.js:148 js/ledger/3-render.js:457 js/ledger/4-creator.js:157 js/ledger/4-creator.js:169 js/ledger/6-gm.js:314 js/ledger/6b-gallery.js:19
+Remove,text,,js/home.js:264 js/home.js:301 js/home.js:310 js/home.js:457 js/ledger/3-render.js:148 js/ledger/3-render.js:457 js/ledger/4-creator.js:157 js/ledger/4-creator.js:169 js/ledger/6-gm.js:314 js/ledger/6b-gallery.js:19
 Remove {name},text,,js/ledger/3-render.js:120 js/ledger/3-render.js:371 js/ledger/6-gm.js:252 js/ledger/6-gm.js:339
 Remove {name} from the party? Their sheet is deleted for everyone. This can’t be undone.,text,,js/ledger/3-render.js:120
-Remove {name}?,text,,js/home.js:307
+Remove {name}?,text,,js/home.js:310
 Remove 1,text,,js/ledger/3-render.js:196
 Remove 1 horror,text,,js/ledger/6-gm.js:223
 Remove all,text,,js/ledger/6-gm.js:415
-Remove GM,text,,js/home.js:306
+Remove GM,text,,js/home.js:309
 Remove GM PIN,text,,js/ledger/3-render.js:297
 Remove item,text,,js/ledger/3-render.js:192 js/ledger/3-render.js:223
 Remove knack,text,,js/ledger/3-render.js:206
@@ -3178,7 +3181,7 @@ Remove weapon,text,,js/ledger/3-render.js:178
 Removed {enemy},text,,js/ledger/6-gm.js:469
 Removed {n} horror,plural,,js/ledger/2-rules.js:20
 Removed a tome: {tome},text,,js/ledger/5-events.js:115
-Removed from the campaign.,text,,js/home.js:615
+Removed from the campaign.,text,,js/home.js:618
 Removed from the sheet: {name},text,,js/ledger/5-events.js:114
 Removed item,text,,js/ledger/5-events.js:100
 Removed item: {item},text,,js/ledger/5-events.js:100
@@ -3189,9 +3192,9 @@ Removed portrait,text,,js/ledger/5-events.js:64
 Removed weapon,text,,js/ledger/5-events.js:100
 Removed weapon: {weapon},text,,js/ledger/5-events.js:100
 Removing your data,text,,privacy.html:77
-Rename,text,,js/home.js:298
+Rename,text,,js/home.js:300
 Renamed {from} to {to},text,,js/ledger/5-events.js:166
-Renamed.,text,,js/home.js:556
+Renamed.,text,,js/home.js:559
 Rend,text,Enemy: Ghast,js/npcs.js:682
 Rending Claw,text,Enemy: Herald of Flame,js/npcs.js:233
 Rending Clawed Hands,text,Enemy: Pontianak,js/npcs.js:286
@@ -3276,10 +3279,10 @@ Rotting Teeth,text,Enemy: Zombie,js/npcs.js:157
 Round {n},text,,js/ledger/6-gm.js:81
 Rowboat,text,Catalog,js/catalog.js:254
 "Rugged clothes, smith’s or woodcutter’s tools. Tough hide: −1 damage from attacks (minimum 1).",text,Enemy: Bultungin,js/npcs.js:358
-Rule,text,,js/home.js:437
-Rules updated to the official errata (version 1.31).,text,What's new: 2026-12-05-errata,js/whatsnew.js:15
+Rule,text,,js/home.js:440
+Rules updated to the official errata (version 1.31).,text,What's new: 2026-12-05-errata,js/whatsnew.js:19
 Run Li’s Noodle Parlor; parents of the missing sisters,text,Adventure: km-silk,js/adventures.js:227
-Run the whole fight from the Encounter tab,text,What's new: 2026-11-15-fight,js/whatsnew.js:46
+Run the whole fight from the Encounter tab,text,What's new: 2026-11-15-fight,js/whatsnew.js:50
 Runed Flock,text,Adventure: dk-flock,js/adventures.js:157
 Runs a funeral home,text,Adventure: am-thrice,js/adventures.js:89
 Runs Hadley Industries,text,Adventure: tf-grandma,js/adventures.js:71
@@ -3304,15 +3307,15 @@ Sated,text,Enemy: Karekmoon,js/npcs.js:425
 Save,text,,js/admin.js:117
 Save for later,text,,js/ledger/6-gm.js:433
 Save picture,text,,js/cropper.js:25
-Save to an account,text,,js/home.js:182 js/home.js:641 js/ledger/7-boot.js:23 help.html:60
+Save to an account,text,,js/home.js:182 js/home.js:644 js/ledger/7-boot.js:23 help.html:60
 Save to my account,text,,js/home.js:253 help.html:61
 Save username,text,,js/home.js:207
 Save your campaign,text,,js/home.js:192
 Saved clue “{clue}” (hidden),text,,js/ledger/6-gm.js:307
 Saved on this device only,text,,js/ledger/7-boot.js:23
-"Saved to your account, but {n} items didn’t copy.",plural,,js/home.js:412
+"Saved to your account, but {n} items didn’t copy.",plural,,js/home.js:415
 "Saved to your account, so it follows you to your other devices. Emails and notifications to you use it too.",text,,js/home.js:45
-Saved to your account.,text,,js/home.js:412
+Saved to your account.,text,,js/home.js:415
 "Saved, but couldn’t assign the player. Choose them on the sheet.",text,,js/ledger/4-creator.js:210
 Saving picture…,text,,js/home.js:213 js/ledger/6-gm.js:148 js/ledger/6-gm.js:306
 Saving portrait…,text,,js/ledger/3-render.js:72
@@ -3352,14 +3355,14 @@ Search…,text,,js/picker.js:115
 Seats two and tops 60 mph. Price varies up to $300.,text,Catalog,js/catalog.js:254
 Second archetype,text,,js/ledger/3-render.js:328
 "Secrets, plans, NPC motives…",text,,js/ledger/6-gm.js:451
-"See and use the GM tab (encounters, clues, notes, the turn tracker) alongside the GM, without being the GM.",text,,js/home.js:298
+"See and use the GM tab (encounters, clues, notes, the turn tracker) alongside the GM, without being the GM.",text,,js/home.js:302
 See the full picture,text,,js/ledger/3-render.js:63 js/ledger/6-gm.js:145 js/ledger/7-boot.js:26 js/ledger/7-boot.js:36
-See what’s new,text,What's new: 2026-10-19-multiclass,js/whatsnew.js:101
+See what’s new,text,What's new: 2026-10-19-multiclass,js/whatsnew.js:105
 "Seeing a sign of the Elder Things gives her disadvantage on everything, and she must try to destroy it.",text,Enemy: Lady,js/npcs.js:651
 Seeing a sign of the Elder Things gives it disadvantage on everything and it tries to destroy the sign and whoever carries it.,text,Enemy: Shoggoth,js/npcs.js:181
 Seeker,text,Archetype: Seeker,js/catalog.js:13 js/demo.js:5 js/ledger/1-state.js:18 js/ledger/1-state.js:21
 Sees perfectly in the dark and has advantage on complex actions in darkness.,text,Enemy: Child of Blood,js/npcs.js:554
-Select the link and copy it.,text,,js/home.js:607
+Select the link and copy it.,text,,js/home.js:610
 Selfless,text,Catalog; Enemy: Shadows of the Labyrinth,js/catalog.js:199 js/npcs.js:205
 Selfless · Bitter Bite,text,Enemy: Shadows of the Labyrinth,js/npcs.js:205
 Send,text,,js/avatar.js:48 js/avatar.js:117 js/avatar.js:134
@@ -3383,8 +3386,8 @@ Session {n} recap,text,,js/ledger/6-gm.js:335
 Session {n} started,text,,js/ledger/5-events.js:37 js/ledger/6-gm.js:505
 Session {n} started.,text,,js/ledger/6-gm.js:505
 Session recap,text,,js/ledger/6-gm.js:443
-Session reminders off.,text,,js/home.js:591
-Session reminders on.,text,,js/home.js:591
+Session reminders off.,text,,js/home.js:594
+Session reminders on.,text,,js/home.js:594
 Set,text,,js/home.js:288 js/ledger/6-gm.js:383
 Set everyone’s XP to that,text,,js/ledger/6-gm.js:439
 Set GM PIN,text,,js/ledger/3-render.js:295
@@ -3394,7 +3397,7 @@ Set Them Up…,text,Catalog,js/catalog.js:150
 Set this skill’s max (from your archetype) to go past 4+.,text,,js/ledger/2-rules.js:46
 Set to this,text,,js/ledger/3-render.js:222
 Setting up your campaign…,text,,js/home.js:270
-Settings,text,,js/home.js:228 js/home.js:276 js/ledger/3-render.js:303 js/ledger/7-boot.js:23 help.html:78 help.html:106
+Settings,text,,js/home.js:228 js/home.js:276 js/ledger/3-render.js:303 js/ledger/7-boot.js:23 help.html:71 help.html:78 help.html:106
 "Seventeen; cursed, and the killer",text,Adventure: km-harbor,js/adventures.js:215
 Severely Injured,text,,js/ledger/1-state.js:53
 Sextant,text,Catalog,js/catalog.js:257
@@ -3408,7 +3411,7 @@ Shaken,text,,js/ledger/3-render.js:14 help.html:90
 Shantak,text,Adventure: dk-quarry; Enemy: Shantak,js/adventures.js:190 js/npcs.js:708
 Shape-Shifter,text,Enemy: La Lechuza,js/npcs.js:442
 Share Subconscious,text,Catalog,js/catalog.js:100
-Share…,text,,js/home.js:274 js/home.js:315
+Share…,text,,js/home.js:274 js/home.js:318
 Shared dormitory berths and simple meals.,text,Catalog,js/catalog.js:259
 shares reloads,text,Catalog,js/catalog.js:330
 Sharp Knife,text,Enemy: Voodooist,js/npcs.js:571
@@ -3423,7 +3426,7 @@ Shipping magnate who returned from a trip changed,text,Adventure: sn-comet,js/ad
 Shocked,text,,js/ledger/1-state.js:76 js/ledger/1-state.js:82 js/ledger/1-state.js:83 js/ledger/2-rules.js:37
 Shoggoth,text,Enemy: Shoggoth,js/npcs.js:178
 Shopping list,text,,js/ledger/3-render.js:369
-Shopping list and Undo,text,What's new: 2026-11-08-shopping,js/whatsnew.js:68
+Shopping list and Undo,text,What's new: 2026-11-08-shopping,js/whatsnew.js:72
 Show,text,,js/ledger/6-gm.js:349
 Show {n} more,text,,js/ledger/3-render.js:245
 Show fewer,text,,js/ledger/3-render.js:246
@@ -3436,7 +3439,7 @@ Showed {enemy} to the players,text,,js/ledger/6-gm.js:468
 Shown,text,,js/ledger/6-gm.js:251
 "Shown by the GM, and enemies defeated so far.",text,,js/ledger/6-gm.js:358
 Shows a countdown on the campaign’s card and in the ledger for everyone. Times are in each person’s own time zone.,text,,js/home.js:289
-Shows on the campaign’s card and next to its name in the ledger.,text,,js/home.js:299
+Shows on the campaign’s card and next to its name in the ledger.,text,,js/home.js:301
 Shriek,text,Enemy: La Lechuza,js/npcs.js:443
 Shrivelling,text,Catalog,js/catalog.js:65
 Shroud of Shadows,text,Tome: Nahab’s Book of Shadows,js/tomes.js:29
@@ -3473,7 +3476,7 @@ Six black-and-white pictures.,text,Catalog,js/catalog.js:252
 Skedaddle,text,Enemy: Drifter,js/npcs.js:67
 Skeptical,text,Catalog; Enemy: Shadows of the Labyrinth,js/catalog.js:200 js/npcs.js:202
 Skeptical · Leeching Doubt,text,Enemy: Shadows of the Labyrinth,js/npcs.js:202
-Skill,text,Catalog,js/catalog.js:329 js/home.js:459 js/ledger/3-render.js:175 js/ledger/6-gm.js:420
+Skill,text,Catalog,js/catalog.js:329 js/home.js:462 js/ledger/3-render.js:175 js/ledger/6-gm.js:420
 Skill 3+ → 2+ (archetype skills),text,,js/ledger/3-render.js:234
 Skill 4+ → 3+ (archetype skills),text,,js/ledger/3-render.js:234
 Skill 5+ → 4+,text,,js/ledger/3-render.js:234
@@ -3511,13 +3514,13 @@ Someone else,text,,js/home.js:263
 Someone has underlined every third word in red ink.,text,,js/demo.js:5 js/demo.js:39
 Something lives in the walls.,text,,js/demo.js:5 js/demo.js:49
 Something odd at the edge of your senses. No further effect.,text,,js/ledger/1-state.js:75
-Something went wrong ({code}). Try again.,text,,js/home.js:333
+Something went wrong ({code}). Try again.,text,,js/home.js:336
 Something’s broken,text,,js/admin.js:127 js/avatar.js:97
 Something's broken or I have an idea.,text,,help.html:161
 Song of Horror,text,Enemy: Sea Singer,js/npcs.js:247
 Song of the Elders,text,Enemy: Sea Singer,js/npcs.js:248
 Song of the Sea,text,Enemy: Sea Singer,js/npcs.js:246
-Songs of New Orleans,text,Adventure: sn; What's new: 2026-11-27-new-orleans,js/adventures.js:8 js/whatsnew.js:30
+Songs of New Orleans,text,Adventure: sn; What's new: 2026-11-27-new-orleans,js/adventures.js:8 js/whatsnew.js:34
 Sonic Sensitivity,text,Enemy: Trylogog Swarm; Enemy: La Lechuza,js/npcs.js:191 js/npcs.js:444
 Soothing Song,text,Catalog,js/catalog.js:110
 "Sorcery, Hyperborea, Yith, the City of the Great Race",text,Tome: Pnakotic Manuscripts,js/tomes.js:31
@@ -3525,7 +3528,7 @@ Sort by,text,,js/admin.js:109
 South America,text,Adventure: tf-grandma,js/adventures.js:67
 Spear,text,Enemy: Incarnation of Ekwensu; Enemy: Neph; Enemy: Wespling,js/npcs.js:365 js/npcs.js:668 js/npcs.js:704
 Special,text,Catalog,js/catalog.js:329 js/ledger/3-render.js:175
-Special rules,text,,js/home.js:460
+Special rules,text,,js/home.js:463
 Specialty Tool Kit,text,Catalog,js/catalog.js:251
 Spectral Being,text,Enemy: Spectral Raven,js/npcs.js:259
 Spectral Raven,text,Adventure: tf-passage; Enemy: Spectral Raven,js/adventures.js:29 js/npcs.js:258
@@ -3639,10 +3642,10 @@ Start over,text,,js/ledger/4-creator.js:127 js/ledger/4-creator.js:176 help.html
 Start round 1,text,,js/ledger/6-gm.js:404
 Start session {n},text,,js/ledger/6-gm.js:440
 Start this adventure,text,,js/ledger/6-gm.js:106 help.html:126
-Start your own,text,,js/home.js:639 js/ledger/7-boot.js:23
+Start your own,text,,js/home.js:642 js/ledger/7-boot.js:23
 "Started {adventure}: {e} enemies, {p} people and {l} places added, hidden until you show them.",text,,js/ledger/6-gm.js:141
 Started the adventure “{adventure}”,text,,js/ledger/6-gm.js:140
-"Starting a new campaign with the same house rules? In its Settings, under House rules, pick one of your other campaigns and choose Copy. Its rules, weapons and equipment are added (ones you already have by the same name are skipped), and you can change each campaign’s copy without affecting the other.",text,What's new: 2026-12-26-copy-house-rules,js/whatsnew.js:12
+"Starting a new campaign with the same house rules? In its Settings, under House rules, pick one of your other campaigns and choose Copy. Its rules, weapons and equipment are added (ones you already have by the same name are skipped), and you can change each campaign’s copy without affecting the other.",text,What's new: 2026-12-26-copy-house-rules,js/whatsnew.js:16
 Starting a new session and refilling every pool need the GM PIN (on the GM tab) or the master key.,text,,js/ledger/3-render.js:57
 "Starting its turn engaged with fire or similar heat, it suffers the Burned injury.",text,Enemy,js/npcs.js:38
 Starting its turn engaged with fire or strong heat gives it the Burned injury.,text,Enemy: Hune-Mist,js/npcs.js:171
@@ -3761,7 +3764,7 @@ Tap <b>Add</b>. Arkham Horror RPG Ledger appears on your home screen and opens f
 Tap <b>Install app</b> or <b>Add to Home screen</b>.,text,,js/avatar.js:275
 "Tap a portrait, the campaign picture next to the campaign's name, or a handout to see it full size. Spend and refill dice, take damage and horror, record injuries and traumas, manage skills, knacks, weapons, gear and money, and spend XP. The <b>Recent</b> list shows what changed. <b>Open printable sheet</b> gives a print-ready copy (print on Letter paper with background graphics on); <b>Back</b> returns to the ledger. In the installed app on iPhone or iPad, <b>Print</b> opens the sheet in Safari (iOS 17 or later) and brings up the print screen, because the installed app can’t print.",text,,help.html:92
 Tap an investigator to open their sheet.,text,,js/ledger/3-render.js:47
-"Tap Plan next to Buy on the equipment, kit, weapon and knack pickers (or Plan purchases… in the XP section) to collect what you want and see the total in money and XP, and what you’d have left, before spending anything. Buy all buys the lot. After any purchase, a bar at the bottom offers Undo for a few seconds.",text,What's new: 2026-11-08-shopping,js/whatsnew.js:70
+"Tap Plan next to Buy on the equipment, kit, weapon and knack pickers (or Plan purchases… in the XP section) to collect what you want and see the total in money and XP, and what you’d have left, before spending anything. Buy all buys the lot. After any purchase, a bar at the bottom offers Undo for a few seconds.",text,What's new: 2026-11-08-shopping,js/whatsnew.js:74
 Tap the <b>Share</b> button (the square with an arrow) in Safari’s toolbar.,text,,js/avatar.js:274
 Tap the browser’s <b>⋮</b> menu (top right in Chrome).,text,,js/avatar.js:275
 Tapioca Showdown,text,Adventure: tf-market,js/adventures.js:34
@@ -3790,24 +3793,24 @@ Text,text,,js/ledger/6-gm.js:429
 Textbook,text,Catalog,js/catalog.js:251
 Thanks! Your feedback was sent.,text,,js/avatar.js:62
 Thanks! Your message was sent. Replies come to {email}.,text,,js/avatar.js:133
-That campaign no longer exists.,text,,js/home.js:524 js/home.js:535
+That campaign no longer exists.,text,,js/home.js:527 js/home.js:538
 That didn’t work. Try again.,text,,js/admin.js:153
-That email address doesn’t look right.,text,,js/home.js:329 js/home.js:512
+That email address doesn’t look right.,text,,js/home.js:332 js/home.js:515
 That GM PIN isn’t right.,text,,js/ledger/5-events.js:189
 That master key isn’t right.,text,,js/ledger/5-events.js:189
 That sheet’s passcode has changed. Unlock it again to edit.,text,,js/ledger/1-state.js:218
 "That shouldn't normally happen. If it does, changes won't save until it resets around midnight Pacific time; nothing already saved is lost. Keep track on paper until then and let us know with <b>Send feedback</b>.",text,,help.html:154
-That sign-in method isn’t turned on in Firebase yet.,text,,js/home.js:332
+That sign-in method isn’t turned on in Firebase yet.,text,,js/home.js:335
 That slot is locked. Unlock it first.,text,,js/ledger/4-creator.js:212
-That time has already passed.,text,,js/home.js:553 js/ledger/6-gm.js:502
+That time has already passed.,text,,js/home.js:556 js/ledger/6-gm.js:502
 That username is taken.,text,,js/admin.js:72
-That username is taken. Try another.,text,,js/home.js:352
+That username is taken. Try another.,text,,js/home.js:355
 "That’s paid for, not kept, so there’s nothing to add free.",text,,js/ledger/3-render.js:383
-That’s your own email.,text,,js/home.js:513
+That’s your own email.,text,,js/home.js:516
 The {n} campaigns they own go too.,plural,,js/admin.js:116
 "The <b>Gallery</b> at the bottom is for pictures from your games: art, the table, your minis. Anyone in the campaign can add pictures with a caption; tap one to see it full size and swipe through the rest. You can delete your own; the owner and GM can delete any. Clues and handouts the GM has revealed, enemies the GM is showing, the campaign tracker (in-game date, open threads, people met and places), and <b>Past sessions</b>: a recap of each finished session, with the GM's summary on top if they wrote one.",text,,help.html:114
 The Abyssal Pulpit,text,Adventure: am-road,js/adventures.js:81
-"The Adventurer can now raise Agility (not Intuition) to 3+, and the Hunter is capped at 2+ in Agility instead of Athletics; characters created before this keep their skill limits. Like a Rock is now a tier 4 Guardian knack, and a handful of knacks, weapons, gear and the strain rule match the errata wording. Thanks to a Portuguese-speaking player for applying it, along with more Portuguese fixes.",text,What's new: 2026-12-05-errata,js/whatsnew.js:16
+"The Adventurer can now raise Agility (not Intuition) to 3+, and the Hunter is capped at 2+ in Agility instead of Athletics; characters created before this keep their skill limits. Like a Rock is now a tier 4 Guardian knack, and a handful of knacks, weapons, gear and the strain rule match the errata wording. Thanks to a Portuguese-speaking player for applying it, along with more Portuguese fixes.",text,What's new: 2026-12-05-errata,js/whatsnew.js:20
 The Aftermath,text,Adventure: tick; Adventure: tf-fire; Adventure: tf-wood,js/adventures.js:15 js/adventures.js:22 js/adventures.js:52
 The alderman distrusts you: disadvantage on complex actions to influence them.,text,"Ritual, relic or favor: An Alderman’s Favor",js/extras.js:61
 "The alderman helps with city government: introductions, permits and red tape, and in a pinch bigger risks like getting you out of jail.",text,"Ritual, relic or favor: An Alderman’s Favor",js/extras.js:60
@@ -3823,13 +3826,13 @@ The Black Cave,text,Adventure: tf-mind,js/adventures.js:40 js/adventures.js:43
 The book doesn’t give its dice pool; 4 is only a starting point for the GM.,text,Enemy: Basic Dream Beast,js/npcs.js:762
 "The book suggests 1 XP per hour played, plus 1–3 for big moments.",text,,js/ledger/3-render.js:232
 "The book suggests 1 XP per hour played, plus 1–3 for big moments. Tick <b>Momentous</b> for anyone who ended an encounter with all horror dice, took an injury of 4+, faced their past, brought their background into play, or failed badly enough to put the group at risk: they may raise their insight limit for 1 XP.",text,,js/ledger/6-gm.js:438
-the campaign,text,,js/home.js:525
+the campaign,text,,js/home.js:528
 The campaign owner chooses the GM on the campaign page.,text,,js/ledger/6-gm.js:390
 The Caravan,text,Adventure: dk-ulthar,js/adventures.js:183
 The Clinic,text,Adventure: tick,js/adventures.js:15
 The Curiositie Shoppe,text,Adventure: tick,js/adventures.js:15 js/adventures.js:18
 The Curious Case of Cristóvão Ingrande,text,Adventure: sn-comet,js/adventures.js:109
-The current link will stop working.,text,,js/home.js:315
+The current link will stop working.,text,,js/home.js:318
 The Curves of Time and Space,text,Enemy: Hound of Tindalos; Enemy: Tindalos Alpha,js/npcs.js:144 js/npcs.js:435
 "The database refused the request. If you just made yourself an admin, wait a minute for the new rules and try again.",text,,js/admin.js:89
 The dead workers’ leader; his ghost haunts the factory,text,Adventure: tf-market,js/adventures.js:36
@@ -3852,14 +3855,14 @@ The Fort,text,Adventure: km-harbor,js/adventures.js:213
 The Fortune Teller,text,Adventure: dk-fortune; Enemy: The Fortune Teller,js/adventures.js:148 js/npcs.js:621
 The gallery is full ({n} pictures). Delete some to add more.,text,,js/ledger/6b-gallery.js:23
 The Ghoul Priest,text,Adventure: sn-ride,js/adventures.js:123
-"The GM can change anything on any investigator and delete Recent entries, not just use the session tools. They can’t choose who plays each investigator.",text,,js/home.js:298
-The GM can edit every investigator now.,text,,js/home.js:561
-The GM is back to the session tools only.,text,,js/home.js:561
+"The GM can change anything on any investigator and delete Recent entries, not just use the session tools. They can’t choose who plays each investigator.",text,,js/home.js:302
+The GM can edit every investigator now.,text,,js/home.js:564
+The GM is back to the session tools only.,text,,js/home.js:564
 The GM is showing these.,text,,js/ledger/6-gm.js:358
 "The GM offers favors at the end of a session, after XP is earned. Accepting one costs its XP.",text,,js/ledger/3-render.js:461
-"The GM runs the GM tools. You can make yourself the GM, or hand it to a player.",text,,js/home.js:309
-The GM tools are the GM’s alone again.,text,,js/home.js:561
-"The GM’s summary for each session can now run to 10,000 characters, so there’s room for the whole story, not just the highlights.",text,What's new: 2026-11-12-recap,js/whatsnew.js:66
+"The GM runs the GM tools. You can make yourself the GM, or hand it to a player.",text,,js/home.js:312
+The GM tools are the GM’s alone again.,text,,js/home.js:564
+"The GM’s summary for each session can now run to 10,000 characters, so there’s room for the whole story, not just the highlights.",text,What's new: 2026-11-12-recap,js/whatsnew.js:70
 The Greater Quarry,text,Adventure: dk-quarry,js/adventures.js:187
 The Hall of the Atlantic,text,Adventure: am-snake,js/adventures.js:75
 "The handwriting matches the ledger from the harbourmaster's office. It names a meeting ""beneath the lantern, when the tide is lowest.""",text,,js/demo.js:37
@@ -3892,7 +3895,7 @@ The Moonshiner’s Camp,text,Adventure: am-road,js/adventures.js:81
 The Mothman,text,Enemy: The Mothman,js/npcs.js:328
 The Music Flows Through You,text,Catalog,js/catalog.js:116
 The Nail,text,Enemy: Pontianak,js/npcs.js:285
-"The negative side of a personality trait only applies when a trauma triggers it. Under the trait on the sheet, mark when it’s triggered and how long it lasts; a new session clears it. The printable sheet has a Triggered box.",text,What's new: 2026-11-14-negative,js/whatsnew.js:51
+"The negative side of a personality trait only applies when a trauma triggers it. Under the trait on the sheet, mark when it’s triggered and how long it lasts; a new session clears it. The printable sheet has a Triggered box.",text,What's new: 2026-11-14-negative,js/whatsnew.js:55
 "The Neph, Rima and the Geysers, Asterias",text,Tome: Chronicle of the Neph,js/tomes.js:80
 "The Neph’s account of their near-apocalyptic victory over Asterias, carved into molted exoskeletons; the few human copies are hand-drawn and partly translated.",text,Tome: Chronicle of the Neph,js/tomes.js:81
 The Old Leeds House,text,Adventure: tf-devil,js/adventures.js:46 js/adventures.js:49
@@ -3900,9 +3903,9 @@ The Ophidian’s Nightmare,text,Adventure: am-snake; Enemy: Beatriz Almeida; Ene
 "The owner (in the campaign's <b>Settings</b>) or the GM (on the <b>GM</b> tab) sets the date and time of the next game, where it is, and optionally how long it should run. Start typing an address in <b>Where</b> to pick from suggestions. Then:",text,,help.html:106
 The paintings of a struggling artist called Alterri are drawing worshipful crowds and angry mobs to the South Shore boardwalk. Their new homemade paint holds an oil from the Kingsport Caverns that pushes raw emotion into everyone who sees it.,text,Adventure: dk-icon,js/adventures.js:164
 The party is full ({n} investigators).,text,,js/ledger/3-render.js:130
-The passwords don’t match.,text,,js/home.js:343
+The passwords don’t match.,text,,js/home.js:346
 The Pen Is Mightier…,text,Catalog,js/catalog.js:80
-The picture didn’t save; add it again in Settings.,text,,js/home.js:369
+The picture didn’t save; add it again in Settings.,text,,js/home.js:372
 "The pink marble palace, now ruled by the priest",text,Adventure: km-silk,js/adventures.js:228
 The Powder of Ibn Ghazi makes it visible for the scene and stops Half of Another World.,text,Enemy: Servant of the Lurker,js/npcs.js:408
 The Powder of Ibn Ghazi stops Not of This World for the scene.,text,Enemy: Conglomeration of Spheres,js/npcs.js:414
@@ -3931,7 +3934,7 @@ The story,text,,js/ledger/6-gm.js:26 js/ledger/6-gm.js:27
 "The Stranger, Herald of Hastur",text,"Adventure: sn-krewe; Enemy: The Stranger, Herald of Hastur",js/adventures.js:94 js/npcs.js:576
 The survey steamer supporting the dive,text,Adventure: dk-deep,js/adventures.js:156
 The Thompson Files,text,Adventure: tf,js/adventures.js:6
-"The Thompson Files, and published adventures",text,What's new: 2026-11-25-thompson,js/whatsnew.js:42
+"The Thompson Files, and published adventures",text,What's new: 2026-11-25-thompson,js/whatsnew.js:46
 The Thricefold Power,text,Adventure: am-thrice; Enemy: Clarence Sullivan; Enemy: Frank Cox; Enemy: Ethel Smith,js/adventures.js:85 js/npcs.js:496 js/npcs.js:499 js/npcs.js:503 js/npcs.js:507 js/npcs.js:510 js/npcs.js:513 js/npcs.js:517
 The Thunderbolt,text,"Ritual, relic or favor: The Thunderbolt",js/extras.js:34
 The Tick-Tock Club,text,Adventure: tick,js/adventures.js:15 js/adventures.js:18
@@ -3948,13 +3951,13 @@ Their secret hideout,text,Adventure: km-harbor,js/adventures.js:216
 "Their sign-in, profile and username go.",text,,js/admin.js:116
 them,text,,js/ledger/5-events.js:124
 "Theodorus Philetas (Greek), Olaus Wormius (Latin) and John Dee (English) translations",text,Tome: The Necronomicon,js/tomes.js:41
-There’s already an account with that email. Sign in instead.,text,,js/home.js:330
-There’s already an invite waiting for {email}.,text,,js/home.js:514
+There’s already an account with that email. Sign in instead.,text,,js/home.js:333
+There’s already an invite waiting for {email}.,text,,js/home.js:517
 There’s no campaign saved on this device yet. Start one from the home page.,text,,js/ledger/7-boot.js:33
 These are the Game Master’s tools. Players don’t need anything here.,text,,js/ledger/6-gm.js:390
 These go to every device where notifications are on.,text,,js/home.js:117
 "They grow suspicious: diplomacy with them is difficult from then on, and it’s never offered again.",text,"Ritual, relic or favor: Favor of the Corsairs of Leng",js/extras.js:85
-They’ll see the invite on their My campaigns page when they sign in with this email address. We’ll also email them to let them know.,text,,js/home.js:318
+They’ll see the invite on their My campaigns page when they sign in with this email address. We’ll also email them to let them know.,text,,js/home.js:321
 They’re taken out of {n} other campaigns (their investigators stay).,plural,,js/admin.js:116
 Thick hide: −2 damage from attacks (minimum 1); it takes 2+ damage after that to injure it.,text,Enemy: Deep One Bull; Enemy: The Jersey Devil; Enemy: The Mothman; Enemy: Winged Serpent,js/npcs.js:244 js/npcs.js:327 js/npcs.js:333 js/npcs.js:461
 Thick hide: −2 damage from attacks (minimum 1); it takes 2+ damage after that to injure it. Only its head or back shows (30×30 ft).,text,Enemy: Thing in the Depths,js/npcs.js:266
@@ -3978,13 +3981,13 @@ This device needs the passcode again to edit.,text,,js/ledger/5-events.js:181
 this gun,text,,js/ledger/2-rules.js:82 js/ledger/3-render.js:177
 this investigator,text,,js/ledger/1-state.js:201 js/ledger/3-render.js:120
 This investigator is yours now.,text,,js/ledger/5-events.js:58
-This invite link doesn’t work anymore. Ask for a new one.,text,,js/home.js:524
+This invite link doesn’t work anymore. Ask for a new one.,text,,js/home.js:527
 "This is a sample campaign, so nothing you change here is saved.",text,,js/ledger/3-render.js:47
 This is my investigator,text,,js/ledger/3-render.js:85
 This Is My Rifle,text,Enemy: Tommy Muldoon,js/npcs.js:614
 This page is only for the site’s admins.,text,,js/admin.js:87
 This removes your username and sign-in for good.,text,,js/home.js:49
-this rule,text,,js/home.js:449
+this rule,text,,js/home.js:452
 This session,text,,js/ledger/6-gm.js:349 help.html:125
 This sheet is no longer available here. Go back to the ledger and tap “Open printable sheet” again.,text,,print.html:31
 This sheet link is damaged. Go back to the ledger and tap “Open printable sheet” again.,text,,print.html:26
@@ -3992,7 +3995,7 @@ This sheet link is damaged. Go back to the ledger and tap “Open printable shee
 This skill is already at its max.,text,,js/ledger/2-rules.js:46
 "This turn and next, it must save at least half its dice and use them only for reactions.",text,Enemy: Priest of the Empty Sky,js/npcs.js:849
 "This turn and next, it must spend at least half its dice moving away from all opponents, and can’t move closer to any.",text,Enemy: Priest of the Empty Sky,js/npcs.js:850
-This web address isn’t allowed to sign in yet (Firebase → Authentication → Settings → Authorized domains).,text,,js/home.js:332
+This web address isn’t allowed to sign in yet (Firebase → Authentication → Settings → Authorized domains).,text,,js/home.js:335
 "This World, Anathema",text,Enemy: Conglomeration of Spheres,js/npcs.js:414
 Thompson M1921A Submachine Gun,text,Catalog: Thompson M1921A Submachine Gun,js/catalog.js:217
 Thrall Master,text,Enemy: Sheriff John J. Boxleiter,js/npcs.js:486
@@ -4007,8 +4010,8 @@ Thrown Items,text,Enemy: Poltergeist,js/npcs.js:153
 Thrown Spear,text,Enemy: Neph,js/npcs.js:668
 Thrown Teeth,text,Enemy: Rat de Bois Garou,js/npcs.js:575
 "Thursday, October 13, 1927",text,,js/demo.js:5 js/demo.js:40
-"Tick Arkham Mysteries under Books we own in the GM tab to get its three adventures (The Ophidian’s Nightmare, One for the Road and The Thricefold Power), its 16 enemies with their dice pools and page numbers, and the Ars Magnum Oculus in the tomes list. People added by Start this adventure now keep the book’s note to you separately, so showing them to players doesn’t give anything away.",text,What's new: 2026-11-25-arkham-mysteries,js/whatsnew.js:36
-"Tick Kingsport Mysteries under Books we own in the GM tab to get its three adventures (Safe Harbor, Leap of Faith and Dreams of Shrouded Silk) and 15 new profiles, from the cursed werewolf boys and the Witches of Boons and Blights to the Priest of the Empty Sky. Each adventure also uses profiles you already have, such as Lady, zoogs, nightgaunts and Hune-Mists.",text,What's new: 2026-11-28-kingsport-mysteries,js/whatsnew.js:24
+"Tick Arkham Mysteries under Books we own in the GM tab to get its three adventures (The Ophidian’s Nightmare, One for the Road and The Thricefold Power), its 16 enemies with their dice pools and page numbers, and the Ars Magnum Oculus in the tomes list. People added by Start this adventure now keep the book’s note to you separately, so showing them to players doesn’t give anything away.",text,What's new: 2026-11-25-arkham-mysteries,js/whatsnew.js:40
+"Tick Kingsport Mysteries under Books we own in the GM tab to get its three adventures (Safe Harbor, Leap of Faith and Dreams of Shrouded Silk) and 15 new profiles, from the cursed werewolf boys and the Witches of Boons and Blights to the Priest of the Empty Sky. Each adventure also uses profiles you already have, such as Lady, zoogs, nightgaunts and Hune-Mists.",text,What's new: 2026-11-28-kingsport-mysteries,js/whatsnew.js:28
 tier {n},text,,js/ledger/3-render.js:360
 Tier {n},text,Catalog,js/catalog.js:284
 Tier {n} · {xp} XP,text,,js/ledger/3-render.js:335 js/ledger/4-creator.js:156
@@ -4032,16 +4035,16 @@ To the Greater Quarry,text,Adventure: dk-quarry,js/adventures.js:189
 "To use a tome, an investigator must first read it: a difficult Knowledge or Lore action (very difficult if it’s in an ancient language or code). After that they can cast its spells while holding it open and reading aloud. On Lore or Knowledge actions about its topics, each die gets +1.",text,,js/ledger/3-render.js:443
 today {time},text,,js/admin.js:18
 Tomes,text,Catalog,js/catalog.js:338 js/ledger/3-render.js:226
-"Tomes from the book, and the adventure’s creatures",text,What's new: 2026-11-12-tomes,js/whatsnew.js:61
+"Tomes from the book, and the adventure’s creatures",text,What's new: 2026-11-12-tomes,js/whatsnew.js:65
 "Tomes, relics &amp; debts",text,,js/ledger/3-render.js:226 help.html:100 help.html:101
 Tommy Muldoon,text,Enemy: Tommy Muldoon,js/npcs.js:611
 Tongue Ichor,text,Enemy: Tindalos Alpha,js/npcs.js:434
 Tongue Lash,text,Enemy: Hound of Tindalos; Enemy: Tindalos Alpha,js/npcs.js:145 js/npcs.js:436
-Too many tries. Wait a minute and try again.,text,,js/home.js:331
+Too many tries. Wait a minute and try again.,text,,js/home.js:334
 Took {n} damage,plural,,js/ledger/2-rules.js:12
 Took {n} damage — wounded,plural,,js/ledger/2-rules.js:12
 Took 1 horror,text,,js/demo.js:5 js/demo.js:22
-Tools and personal,text,Catalog,js/catalog.js:252 js/home.js:423 js/ledger/3-render.js:338 js/ledger/4-creator.js:163
+Tools and personal,text,Catalog,js/catalog.js:252 js/home.js:426 js/ledger/3-render.js:338 js/ledger/4-creator.js:163
 Tools of its trade.,text,Enemy: Townsperson,js/npcs.js:88
 Tooth of the Leviathan,text,"Ritual, relic or favor: Tooth of the Leviathan",js/extras.js:50
 Torch,text,Catalog,js/catalog.js:251
@@ -4056,7 +4059,7 @@ Tough Love,text,Enemy: Nancy “Granny” Orne,js/npcs.js:603
 Touring Car (new),text,Catalog,js/catalog.js:254
 Touring Car (used),text,Catalog,js/catalog.js:254
 Townsperson,text,Adventure: sn-comet; Adventure: dk-icon; Enemy: Townsperson,js/adventures.js:112 js/adventures.js:166 js/npcs.js:87
-Track the negative side of personality,text,What's new: 2026-11-14-negative,js/whatsnew.js:50
+Track the negative side of personality,text,What's new: 2026-11-14-negative,js/whatsnew.js:54
 Tracker,text,Catalog,js/catalog.js:160
 Trained,text,Catalog,js/catalog.js:161
 Trait,text,Catalog,js/catalog.js:326 js/catalog.js:327 js/ledger/4-creator.js:132
@@ -4066,7 +4069,7 @@ Transatlantic Liner (steerage),text,Catalog,js/catalog.js:259
 Transference,text,Tome: The Necronomicon,js/tomes.js:47
 Transformation,text,"Enemy: Leo Sayre; Enemy: Wally Rigg, Half-Transformed",js/npcs.js:770 js/npcs.js:779
 Transplant Brain,text,Enemy: Mi-Go Scientist,js/npcs.js:301
-Transport,text,Catalog,js/catalog.js:254 js/catalog.js:258 js/home.js:423 js/ledger/3-render.js:348 js/ledger/3-render.js:385 js/ledger/4-creator.js:100 js/ledger/4-creator.js:163
+Transport,text,Catalog,js/catalog.js:254 js/catalog.js:258 js/home.js:426 js/ledger/3-render.js:348 js/ledger/3-render.js:385 js/ledger/4-creator.js:100 js/ledger/4-creator.js:163
 Trapezohedron Dagger,text,Enemy: Sheriff John J. Boxleiter,js/npcs.js:487
 Trapped in the Maze,text,Adventure: sn-maze,js/adventures.js:129
 Trauma: {trauma},text,,js/ledger/2-rules.js:41
@@ -4094,12 +4097,12 @@ Try it without an account,text,,js/home.js:166 js/ledger/1-state.js:5
 Trying it without an account,text,,help.html:41 help.html:55
 Trylogog Swarm,text,Enemy: Trylogog Swarm,js/npcs.js:188
 Tuba,text,Catalog,js/catalog.js:261
-Turn notifications off.,text,,js/home.js:593
-Turn notifications on.,text,,js/home.js:593
+Turn notifications off.,text,,js/home.js:596
+Turn notifications on.,text,,js/home.js:596
 Turn off,text,,js/home.js:110 js/ledger/3-render.js:305
 Turn on,text,,js/ledger/3-render.js:305
 Turn on notifications,text,,js/home.js:111
-Turned on,text,,js/home.js:445
+Turned on,text,,js/home.js:448
 Twelve; a natural dreamer forced to serve Isellia,text,Adventure: km-leap,js/adventures.js:221
 "Twenty dollars, wool-lined jacket, cultist robes, badge, flashlight, handcuffs.",text,Enemy: Sheriff John J. Boxleiter,js/npcs.js:487
 Twisting Paths,text,Enemy: Aziza,js/npcs.js:352
@@ -4139,7 +4142,7 @@ Unique,text,"Ritual, relic or favor: The Thunderbolt; Ritual, relic or favor: Ch
 "Unique (fire, air, poison or disease)",text,,js/ledger/1-state.js:71
 "Unique, from your books",text,,js/ledger/1-state.js:72 js/ledger/1-state.js:93
 Universal ammo,text,House rule: universalAmmo,js/house-rules.js:9 js/ledger/3-render.js:170
-Unknown,text,,js/home.js:305
+Unknown,text,,js/home.js:308
 Unleash Nightmares,text,Catalog; Enemy: The Dreaming Child,js/catalog.js:97 js/npcs.js:755
 Unlimited streetcar rides for a week.,text,Catalog,js/catalog.js:264
 Unlock,text,,js/ledger/3-render.js:105 js/ledger/3-render.js:298
@@ -4163,10 +4166,10 @@ Update,text,,js/home.js:288 js/ledger/6-gm.js:383
 Upload a photo,text,,js/home.js:41
 Use {n} left,text,,js/ledger/3-render.js:184
 Use {n} marked,text,,js/ledger/3-render.js:184
-Use {name},text,,js/home.js:449
-"Use 3–20 letters, numbers or underscores.",text,,js/home.js:350
+Use {name},text,,js/home.js:452
+"Use 3–20 letters, numbers or underscores.",text,,js/home.js:353
 Use at least 4 characters.,text,,js/ledger/5-events.js:178 js/ledger/5-events.js:182
-Use at least 6 characters for your password.,text,,js/home.js:329
+Use at least 6 characters for your password.,text,,js/home.js:332
 "Use Athletics instead of Melee Combat for unarmed attacks and for reactions against melee. Your unarmed injury rating is 3, and you roll 1d3 for the injuries you inflict.",text,Catalog,js/catalog.js:122
 Use it (+1 insight),text,,js/ledger/3-render.js:201
 Use master key,text,,js/ledger/3-render.js:57
@@ -4175,7 +4178,7 @@ Used {item}: recovered 1 insight,text,,js/ledger/2-rules.js:43
 Used {item}: removed 1 horror ({n} left),text,,js/ledger/2-rules.js:23
 Used the last of {item},text,,js/ledger/2-rules.js:72
 Used this session,text,,js/ledger/3-render.js:197 js/ledger/3-render.js:201
-Useful items,text,Catalog,js/catalog.js:251 js/catalog.js:257 js/catalog.js:262 js/home.js:423 js/home.js:579 js/ledger/3-render.js:338 js/ledger/4-creator.js:163
+Useful items,text,Catalog,js/catalog.js:251 js/catalog.js:257 js/catalog.js:262 js/home.js:426 js/home.js:582 js/ledger/3-render.js:338 js/ledger/4-creator.js:163
 Username,text,,js/admin.js:95 js/home.js:38 js/home.js:206
 Username changed.,text,,js/admin.js:173
 Users,text,,js/admin.js:93 js/admin.js:94
@@ -4191,7 +4194,7 @@ Variable Size,text,Enemy: Omniphagous Fungi,js/npcs.js:304
 Vehicle,text,Catalog,js/catalog.js:337 js/ledger/3-render.js:224
 Vengeance and Void,text,Adventure: am-thrice,js/adventures.js:87
 Venomous Bite,text,Enemy: Children of Yig; Enemy: Beatriz Almeida,js/npcs.js:119 js/npcs.js:466
-Verification email sent.,text,,js/home.js:609
+Verification email sent.,text,,js/home.js:612
 "Verify your email to see invites sent to {email}. Check your inbox for the link, then reload.",text,,js/home.js:237
 Vermin Swarm,text,Enemy: Vermin Swarm,js/npcs.js:89
 Very Accurate,text,Catalog,js/catalog.js:166
@@ -4225,7 +4228,7 @@ Voidstar Longstaff,text,Enemy: Priest of the Empty Sky,js/npcs.js:844
 Voodoo Practitioner’s Favor,text,"Ritual, relic or favor: Voodoo Practitioner’s Favor",js/extras.js:67
 Voodooist,text,Enemy: Voodooist,js/npcs.js:566
 Vulnerable Bits,text,Enemy: Penanggal,js/npcs.js:279
-Waiting to join,text,,js/home.js:319
+Waiting to join,text,,js/home.js:322
 Walking Cane,text,Enemy: Baron Samedi (Lucien Deautrive),js/npcs.js:539
 "Wally Rigg, Half-Transformed",text,"Adventure: km-harbor; Enemy: Wally Rigg, Half-Transformed",js/adventures.js:214 js/npcs.js:777
 "Wally Rigg, Unleashed",text,"Adventure: km-harbor; Enemy: Wally Rigg, Unleashed",js/adventures.js:214 js/npcs.js:782
@@ -4240,8 +4243,8 @@ Weak Mind,text,Enemy: Local Official,js/npcs.js:591
 Weak Spot,text,Catalog,js/catalog.js:176
 Weaknesses,text,,js/ledger/6-gm.js:280
 Wealth of Knowledge,text,Enemy: Doctor Henry Armitage,js/npcs.js:105
-weapon,text,,js/home.js:434 js/home.js:441 js/home.js:459 js/home.js:468 js/home.js:579 js/ledger/1-state.js:178 js/ledger/2-rules.js:83
-Weapon,text,Catalog,js/catalog.js:329 js/home.js:437 js/ledger/3-render.js:174 js/ledger/6-gm.js:227
+weapon,text,,js/home.js:437 js/home.js:444 js/home.js:462 js/home.js:471 js/home.js:582 js/ledger/1-state.js:178 js/ledger/2-rules.js:83
+Weapon,text,Catalog,js/catalog.js:329 js/home.js:440 js/ledger/3-render.js:174 js/ledger/6-gm.js:227
 Weapons,text,Catalog,js/catalog.js:329 js/ledger/3-render.js:170 js/ledger/4-creator.js:7 js/ledger/4-creator.js:163 js/ledger/4-creator.js:167
 Weaver of Flesh,text,Enemy: Thrall of Tsocathra,js/npcs.js:691
 Web-spinner,text,Enemy: Web-spinner,js/npcs.js:720
@@ -4250,14 +4253,14 @@ Webbed Slam,text,Enemy: Red-footed Wamp,js/npcs.js:728
 Webley Service Revolver,text,Catalog: Webley Service Revolver,js/catalog.js:218
 Weekly salary,text,Catalog,js/catalog.js:335 js/ledger/3-render.js:237 js/ledger/4-creator.js:129
 Welcome back,text,,js/home.js:165
-"Welcome, {name}.",text,,js/home.js:354
+"Welcome, {name}.",text,,js/home.js:357
 Well Hidden,text,Enemy: Zoog,js/npcs.js:663
 Werewolf,text,Enemy: Werewolf,js/npcs.js:694
 Wespling,text,Adventure: dk-manifest; Enemy: Wespling,js/adventures.js:136 js/npcs.js:699
 What did the harbourmaster sell to the Order?,text,,js/demo.js:5 js/demo.js:42
 What happened there,text,,js/ledger/6-gm.js:320
 What happened? What were you trying to do?,text,,js/avatar.js:42
-What it does,text,,js/home.js:458 js/home.js:462 js/ledger/3-render.js:187 js/ledger/3-render.js:206
+What it does,text,,js/home.js:461 js/home.js:465 js/ledger/3-render.js:187 js/ledger/3-render.js:206
 What kind of feedback,text,,js/avatar.js:45
 What the GM has revealed. Newest first.,text,,js/ledger/6-gm.js:353
 What the site keeps,text,,privacy.html:43
@@ -4309,10 +4312,10 @@ When it’s the investigators’ turn in a fight,text,,js/home.js:116
 "When someone within 20 ft is targeted by a complex action, a Presence reaction makes Alterri the target instead.",text,"Enemy: Alterri, Starving Artist",js/npcs.js:640
 "When someone within 50 ft casts a spell, a Lore reaction (−1 to the die) makes it fail. A 1 costs 1 horror.",text,Tome: Fragments of the Book of Eibon,js/tomes.js:25
 When the GM reveals a clue to me,text,,js/home.js:116
-"When the GM ticks Dreams of Kingsport under Books we own, players get the Dreamer archetype (choose which three skills can reach 3+), four weapons, sailing gear and boats, three tomes, four favors, six relics and the Litany of Dreams trauma. GMs get its 38 enemies and allies, from Kingsport townsfolk to gugs and shantaks, and 13 adventures, including the full Dream Manifest. Unique traumas from Songs of New Orleans now appear in the trauma picker too.",text,What's new: 2026-11-27-kingsport,js/whatsnew.js:28
-"When the GM ticks Songs of New Orleans under Books we own, players get the Musician archetype, seven weapons, musical instruments and other gear, three tomes, and lists for Voodoo rituals, relics and favors on their sheets. GMs get its 13 enemies and allies and seven adventures, from the full Krewe in Yellow to six short mysteries around the city.",text,What's new: 2026-11-27-new-orleans,js/whatsnew.js:32
+"When the GM ticks Dreams of Kingsport under Books we own, players get the Dreamer archetype (choose which three skills can reach 3+), four weapons, sailing gear and boats, three tomes, four favors, six relics and the Litany of Dreams trauma. GMs get its 38 enemies and allies, from Kingsport townsfolk to gugs and shantaks, and 13 adventures, including the full Dream Manifest. Unique traumas from Songs of New Orleans now appear in the trauma picker too.",text,What's new: 2026-11-27-kingsport,js/whatsnew.js:32
+"When the GM ticks Songs of New Orleans under Books we own, players get the Musician archetype, seven weapons, musical instruments and other gear, three tomes, and lists for Voodoo rituals, relics and favors on their sheets. GMs get its 13 enemies and allies and seven adventures, from the full Krewe in Yellow to six short mysteries around the city.",text,What's new: 2026-11-27-new-orleans,js/whatsnew.js:36
 "When the story is over, mark the campaign complete. It moves to Completed on your campaigns page with its finish date, and everything stays readable. Investigators can still be brought into new campaigns.",text,,js/ledger/6-gm.js:372
-"When the story is over, the owner or GM can mark the campaign complete from the bottom of the Journal: it becomes a read-only record under Completed on your campaigns page. In Settings, owners can also turn on the GM tools for themselves and let the GM edit every investigator.",text,What's new: 2026-10-24-finish,js/whatsnew.js:76
+"When the story is over, the owner or GM can mark the campaign complete from the bottom of the Journal: it becomes a read-only record under Completed on your campaigns page. In Settings, owners can also turn on the GM tools for themselves and let the GM edit every investigator.",text,What's new: 2026-10-24-finish,js/whatsnew.js:80
 "When tracking with Intuition, learn one extra detail about the target (injuries, diet, abilities…) per success beyond the first.",text,Catalog,js/catalog.js:49
 "When you Aid an Ally, spend 1 insight to also aid a second ally within 15 feet.",text,Catalog,js/catalog.js:199
 "When you roll a 6 on a reaction to avoid an attack, heal 1 damage.",text,Catalog,js/catalog.js:43
@@ -4384,11 +4387,11 @@ Wretched Rallying,text,Enemy: Hune-Mist Fledgling Swarm,js/npcs.js:817
 Wristwatch,text,Catalog,js/catalog.js:252
 Write a clue or add a picture first.,text,,js/ledger/6-gm.js:305
 Write a message first.,text,,js/avatar.js:57 js/avatar.js:128
-"Write the house rules your group uses. While house rules are turned on, ticked ones apply to everyone in this campaign.",text,,js/home.js:448
-Write your own:,text,,js/home.js:468
+"Write the house rules your group uses. While house rules are turned on, ticked ones apply to everyone in this campaign.",text,,js/home.js:451
+Write your own:,text,,js/home.js:471
 Writhing coils: −1 physical damage (minimum 1).,text,Enemy: Summoned Viper Swarm,js/npcs.js:470
 Writhing Tendrils,text,Enemy: Shadows of the Labyrinth,js/npcs.js:211
-Wrong email or password.,text,,js/home.js:330
+Wrong email or password.,text,,js/home.js:333
 Wrong passcode.,text,,js/ledger/5-events.js:189
 XP,text,,js/ledger/6-gm.js:328
 XP cost,text,,js/ledger/3-render.js:450
@@ -4396,39 +4399,39 @@ XP left,text,,js/ledger/4-creator.js:172
 XP left: {n} of {max},text,,js/ledger/4-creator.js:139
 XP to award,text,,js/ledger/3-render.js:232
 "Yes, delete everything",text,,js/home.js:52
-"Yes, delete it",text,,js/home.js:252 js/home.js:321
-"Yes, leave",text,,js/home.js:323
+"Yes, delete it",text,,js/home.js:252 js/home.js:324
+"Yes, leave",text,,js/home.js:326
 "Yes, remove it",text,,js/ledger/3-render.js:296
 "Yes, to play (<a href=""https://store.asmodee.com/products/arkham-horror-rpg-core-rulebook"" target=""_blank"" rel=""noopener"">buy it from Asmodee</a>). The site tracks your game; it doesn't replace the rules. Knack effects and other game text here are short summaries in our own words, not the book's text, and you can edit them on your sheet. See <a href=""#about"">About this site</a>.",text,,help.html:150
 yesterday {time},text,,js/admin.js:19
 Yithian,text,Enemy: Yithian,js/npcs.js:705
 Yithian Explorer,text,Adventure: tf-mind; Enemy: Yithian Explorer,js/adventures.js:41 js/npcs.js:319
 "Yog-Sothoth, divination, resurrection, gateways and paths to other dimensions",text,Tome: Ars Magnum Oculus,js/tomes.js:54
-You,text,Catalog,js/admin.js:120 js/catalog.js:320 js/demo.js:5 js/demo.js:16 js/home.js:406 js/localdb.js:93 js/ledger/3-render.js:42 js/ledger/4-creator.js:115
+You,text,Catalog,js/admin.js:120 js/catalog.js:320 js/demo.js:5 js/demo.js:16 js/home.js:409 js/localdb.js:93 js/ledger/3-render.js:42 js/ledger/4-creator.js:115
 You already have your investigator.,text,,js/ledger/5-events.js:58
 You already have your investigator. Only the campaign owner can add more.,text,,js/ledger/3-render.js:129 js/ledger/4-creator.js:30
 You are dead — unless you permanently lower your insight limit by 2 to survive.,text,,js/ledger/1-state.js:56
 You can edit any investigator as the campaign owner.,text,,js/ledger/3-render.js:82
 You can edit any investigator as the GM.,text,,js/ledger/3-render.js:82
-You can edit every investigator again.,text,,js/home.js:561
+You can edit every investigator again.,text,,js/home.js:564
 "You can leave a campaign, give up an investigator, or (as an owner) remove investigators from inside the site. To delete your account, click your name at the top of the page and choose <b>Delete my account</b>. That removes your username and sign-in, deletes campaigns you own, and takes you out of the others. To ask what's stored about you, email <a href=""mailto:maniac78@gmail.com"">maniac78@gmail.com</a>.",text,,privacy.html:78
 You can only strain when your pool limit is below its maximum.,text,,js/ledger/2-rules.js:17
-You can own up to {n} campaigns.,text,,js/home.js:363
+You can own up to {n} campaigns.,text,,js/home.js:366
 "You can talk with any cat, and you have advantage on complex Presence actions to win one’s help.",text,"Ritual, relic or favor: Favor of Ulthar",js/extras.js:80
-You can use the GM tools now.,text,,js/home.js:561
+You can use the GM tools now.,text,,js/home.js:564
 You can view the GM tools. Only the GM PIN can change them.,text,,js/ledger/3-render.js:291
 You can’t act until you’re attacked or someone shakes you out of it with a complex Athletics action.,text,,js/ledger/1-state.js:87
 You can’t lower your horror dice limit for the rest of the session.,text,Catalog,js/catalog.js:195
 You gave up this investigator. Anyone in the campaign without one can claim it.,text,,js/ledger/5-events.js:59
 "You get the GM tab: scenes, enemies, clues and XP.",text,,js/home.js:262
 You have your investigator. Only the campaign owner can add more.,text,,js/ledger/3-render.js:51
-You joined {name}.,text,,js/home.js:525 js/home.js:534
-You left {name}.,text,,js/home.js:618
+You joined {name}.,text,,js/home.js:528 js/home.js:537
+You left {name}.,text,,js/home.js:621
 You Lot Best Clear Out,text,Adventure: am-road,js/adventures.js:81
 You move at half speed.,text,,js/ledger/1-state.js:47
 You need a tier {tier} knack first.,text,,js/ledger/2-rules.js:66 js/ledger/4-creator.js:197 js/ledger/5-events.js:253
 You opened an invite link. Join to see the party and make your investigator.,text,,js/home.js:236
-"You own {n} campaigns, the most allowed. Delete one first, then save this one.",text,,js/home.js:389
+"You own {n} campaigns, the most allowed. Delete one first, then save this one.",text,,js/home.js:392
 "You own {n} campaigns, the most allowed. Delete one to start another.",text,,js/home.js:242
 "You remember everything you see or read, so no memory checks, and you can cast any spell you’ve read without the source. But whenever you suffer a trauma, add 1 to the roll.",text,Catalog,js/catalog.js:76
 You’ll leave {list}; investigators you played there stay with those campaigns.,text,,js/home.js:49
@@ -4443,7 +4446,7 @@ Youngest daughter of the family; invited the investigators,text,Adventure: dk-so
 Your account,text,,js/avatar.js:17 js/avatar.js:19 js/home.js:37 help.html:41 help.html:111 help.html:137 help.html:138 help.html:140 help.html:160 privacy.html:48
 Your account was deleted.,text,,js/home.js:154
 "Your browser blocked the new tab, so the sheet was downloaded instead.",text,,js/ledger/4-creator.js:240
-Your campaign,text,,js/home.js:163 js/home.js:265 js/home.js:560
+Your campaign,text,,js/home.js:163 js/home.js:265 js/home.js:563
 "Your connection dropped. Changes you make are kept and sync when you're back online, as long as you leave the page open.",text,,help.html:156
 Your email,text,,js/avatar.js:112
 Your email is only used to reply.,text,,js/avatar.js:117
